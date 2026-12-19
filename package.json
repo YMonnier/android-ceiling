@@ -9,7 +9,8 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "build": "node scripts/build.ts",
+    "build": "node --disable-warning=ExperimentalWarning scripts/build.ts",
+    "serve": "node scripts/serve.ts",
     "validate": "node scripts/build.ts --check",
     "report": "node src/cli.ts report",
     "test": "node --test test/*.test.ts",

@@ -44,9 +44,10 @@ Rules:
 | `dist/devices.json` | Every device, sorted by id                    |
 | `dist/models.json`  | `BUILD.MODEL` (uppercase) → device id, for lookups |
 
-Both files are published on GitHub Pages on every push to `main`:
-[`devices.json`](https://yseemonnier.com/android-ceiling/devices.json),
-[`models.json`](https://yseemonnier.com/android-ceiling/models.json).
+Everything is published on GitHub Pages on every push to `main`:
+the website **https://ymonnier.github.io/android-ceiling/** (device search, ceiling chart, in-browser impact report),
+[`devices.json`](https://ymonnier.github.io/android-ceiling/devices.json),
+[`models.json`](https://ymonnier.github.io/android-ceiling/models.json).
 
 ## Impact report
 
@@ -84,14 +85,18 @@ npm install
 npm run validate   # check data/devices
 npm test
 npm run typecheck
-npm run build      # write dist/
+npm run build      # write dist/ (JSON + website)
+npm run serve      # preview dist/ on http://localhost:4321
 ```
+
+The website lives in `site/`: plain HTML, CSS and TypeScript, no framework, no bundler.
+`npm run build` type-strips `site/app.ts` and the browser-safe modules it shares with the CLI (`src/impact.ts`, `src/csv.ts`, `src/models.ts`).
 
 ## Roadmap
 
 - [ ] Seed data: Google Play device catalog (model codes) + endoflife.date (Pixel, Samsung)
 - [ ] Top 50 most common devices
-- [ ] Static website: device search + in-browser impact report
+- [x] Static website: device search + in-browser impact report
 - [x] Publish `dist/*.json` on GitHub Pages
 - [ ] Publish the CLI on npm
 - [ ] Scrapers that open pull requests (official manufacturer sources only)

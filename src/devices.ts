@@ -3,7 +3,10 @@ import { join, relative, sep } from 'node:path';
 import { Ajv } from 'ajv';
 import { parse } from 'yaml';
 import schema from '../schema/device.schema.json' with { type: 'json' };
+import { normalizeModel } from './models.ts';
 import type { Device, DeviceFile } from './types.ts';
+
+export { normalizeModel };
 
 export const DEVICES_DIR = new URL('../data/devices/', import.meta.url).pathname;
 
@@ -21,11 +24,6 @@ function yamlFiles(dir: string): string[] {
     .filter((e) => e.isFile() && e.name.endsWith('.yaml'))
     .map((e) => join(e.parentPath, e.name))
     .sort();
-}
-
-/** Normalizes a Build.MODEL value for lookups. */
-export function normalizeModel(model: string): string {
-  return model.trim().toUpperCase();
 }
 
 /** Reads, validates and cross-checks every device file. */

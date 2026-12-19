@@ -60,3 +60,10 @@ test('parseUsageCsv handles semicolons and custom columns', () => {
 
   assert.throws(() => parseUsageCsv('a,b\n1,2\n'), /Column "model" not found/);
 });
+
+test('parseUsageCsv uses one separator per file, so ";" inside a comma-separated value stays intact', () => {
+  const csv = 'Brand,Model Name,Android SDK Versions,Install base\nsamsung,Galaxy S24,34;35;36,5531\n';
+  assert.deepEqual(parseUsageCsv(csv, { model: 'Model Name', os: 'Android SDK Versions', users: 'Install base' }), [
+    { model: 'Galaxy S24', os: '34;35;36', users: 5531 },
+  ]);
+});
