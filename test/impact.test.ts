@@ -67,3 +67,16 @@ test('parseUsageCsv uses one separator per file, so ";" inside a comma-separated
     { model: 'Galaxy S24', os: '34;35;36', users: 5531 },
   ]);
 });
+
+test('analyzeImpact: with status unknown, max_os is a lower bound (never "stuck")', () => {
+  const soFar: Device = { ...device('test/so-far', ['SOFAR'], 12), max_os_status: 'unknown' };
+  const rows = [
+    { model: 'SOFAR', os: '11', users: 4 },
+    { model: 'OLD-1', os: '11', users: 2 },
+  ];
+  const at12 = analyzeImpact(rows, [...devices, soFar], 12);
+  assert.equal(at12.unknown.users, 4, 'known up to 12 so far: might still update');
+  assert.equal(at12.stuck.users, 2, 'final ceiling 12: stuck');
+  const at11 = analyzeImpact(rows, [...devices, soFar], 11);
+  assert.equal(at11.upgradable.users, 6, 'both reach 12 at least');
+});

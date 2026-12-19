@@ -86,7 +86,10 @@ type Verdict = { kind: 'good' | 'critical' | 'unknown' | 'none'; label: string }
 function verdict(d: Device): Verdict {
   if (d.launch_os != null && d.launch_os > dropUpTo) return { kind: 'none', label: 'Not affected' };
   if (d.max_os == null) return { kind: 'unknown', label: 'Ceiling unknown' };
-  if (d.max_os > dropUpTo) return { kind: 'good', label: `Can update to ${d.max_os}` };
+  if (d.max_os > dropUpTo) {
+    return { kind: 'good', label: d.max_os_status === 'unknown' ? `Can update to ${d.max_os}+` : `Can update to ${d.max_os}` };
+  }
+  if (d.max_os_status === 'unknown') return { kind: 'unknown', label: `${d.max_os} so far, ceiling unknown` };
   return { kind: 'critical', label: `Stuck on ${d.max_os}` };
 }
 
@@ -142,7 +145,13 @@ function ceilingCell(d: Device): HTMLDivElement {
       cell.append(h('div', { class: 'dot', style: `left:${left(from) + width(0.5)}%` }));
     }
     const label =
-      d.max_os == null ? 'max ?' : d.max_os_status === 'promised' ? `${d.max_os} promised` : String(d.max_os);
+      d.max_os == null
+        ? 'max ?'
+        : d.max_os_status === 'promised'
+          ? `${d.max_os} promised`
+          : d.max_os_status === 'unknown'
+            ? `${d.max_os}+`
+            : String(d.max_os);
     cell.append(h('span', { class: 'end-label', style: `left:${left(to + 1)}%` }, label));
   } else {
     cell.append(h('span', { class: 'end-label', style: 'left:0' }, 'No data yet'));
@@ -156,7 +165,14 @@ function ceilingCell(d: Device): HTMLDivElement {
       ['Model codes', d.model_codes.join(', ')],
       ['Released', d.release_date ?? 'unknown'],
       ['Launched with', d.launch_os != null ? `Android ${d.launch_os}` : 'unknown'],
-      ['Ceiling', d.max_os != null ? `Android ${d.max_os} (${d.max_os_status})` : 'unknown'],
+      [
+        'Ceiling',
+        d.max_os == null
+          ? 'unknown'
+          : d.max_os_status === 'unknown'
+            ? `at least Android ${d.max_os}`
+            : `Android ${d.max_os} (${d.max_os_status})`,
+      ],
       ['OS updates until', d.os_updates_until ?? 'unknown'],
       ['Security until', d.security_updates_until ?? 'unknown'],
       ['Sources', String(d.sources.length)],
