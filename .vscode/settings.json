@@ -1,0 +1,5 @@
+{
+  "yaml.schemas": {
+    "./schema/device.schema.json": "data/devices/**/*.yaml"
+  }
+}
