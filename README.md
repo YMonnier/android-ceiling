@@ -44,6 +44,10 @@ Rules:
 | `dist/devices.json` | Every device, sorted by id                    |
 | `dist/models.json`  | `BUILD.MODEL` (uppercase) → device id, for lookups |
 
+Both files are published on GitHub Pages on every push to `main`:
+[`devices.json`](https://yseemonnier.com/android-ceiling/devices.json),
+[`models.json`](https://yseemonnier.com/android-ceiling/models.json).
+
 ## Impact report
 
 Export your users per model and OS version as CSV (Firebase, Play Console, Mixpanel…):
@@ -88,7 +92,8 @@ npm run build      # write dist/
 - [ ] Seed data: Google Play device catalog (model codes) + endoflife.date (Pixel, Samsung)
 - [ ] Top 50 most common devices
 - [ ] Static website: device search + in-browser impact report
-- [ ] Publish `dist/*.json` on GitHub Pages and the CLI on npm
+- [x] Publish `dist/*.json` on GitHub Pages
+- [ ] Publish the CLI on npm
 - [ ] Scrapers that open pull requests (official manufacturer sources only)
 
 ## Contributing
