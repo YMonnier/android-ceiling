@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Google
+name: Pixel 5
+model_codes:
+  - Pixel 5
+release_date: 2020-10
+launch_os: 11
+max_os: 14
+max_os_status: final
+os_updates_until: 2023-11
+security_updates_until: 2023-11
+sources:
+  - url: https://endoflife.date/pixel
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/wiki/Pixel_5
+    fields: [launch_os, max_os]
+    checked: 2026-12-19
