@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S21 Ultra 5G
+model_codes:
+  - SC-52B
+  - SM-G9980
+  - SM-G998B
+  - SM-G998N
+  - SM-G998U
+  - SM-G998U1
+  - SM-G998W
+release_date: 2021-01
+launch_os: 11
+max_os: 15
+max_os_status: final
+os_updates_until: 2025-10
+security_updates_until: 2026-02
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S21&oldid=1386448618
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

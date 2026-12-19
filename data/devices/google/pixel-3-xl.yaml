@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Google
+name: Pixel 3 XL
+model_codes:
+  - Pixel 3 XL
+release_date: 2018-10
+launch_os: 9
+max_os: 12
+max_os_status: final
+os_updates_until: 2021-10
+security_updates_until: 2021-10
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/pixel
+    fields: [release_date, launch_os, max_os, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19

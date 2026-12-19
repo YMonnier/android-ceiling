@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCT (Alcatel)
+name: Alcatel 1
+model_codes:
+  - 5033A
+  - 5033D
+  - 5033D_EEA
+  - 5033D_RU
+  - 5033EP
+  - 5033F
+  - 5033FP
+  - 5033F_EEA
+  - 5033F_RU
+  - 5033G
+  - 5033G_EEA
+  - 5033J
+  - 5033M
+  - 5033MP
+  - 5033O
+  - 5033Q
+  - 5033S
+  - 5033T
+  - 5033X
+  - 5033X_EEA
+  - 5033Y
+  - 5033Y_EEA
+  - Alcatel T 5033T
+  - HEYOU10
+  - Optus X Start
+  - Orange Rise 54_Alcatel_5033D
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

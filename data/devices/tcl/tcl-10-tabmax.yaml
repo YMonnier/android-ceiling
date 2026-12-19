@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCL
+name: TCL 10 TABMAX
+model_codes:
+  - 9296G
+  - 9296G_EEA
+  - 9296G_RU
+  - 9296G_TR
+  - 9296X
+  - 9296X_EEA
+  - 9296X_TR
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

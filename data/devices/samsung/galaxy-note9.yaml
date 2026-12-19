@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note9
+model_codes:
+  - SC-01L
+  - SCV40
+  - SM-N9600
+  - SM-N960F
+  - SM-N960N
+  - SM-N960U
+  - SM-N960U1
+  - SM-N960W
+release_date: 2018-08
+launch_os: 8
+max_os: 10
+max_os_status: final
+os_updates_until:
+security_updates_until: 2022-07
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_9&oldid=1385435430
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

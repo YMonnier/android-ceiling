@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCT (Alcatel)
+name: Alcatel 3X
+model_codes:
+  - 5048A
+  - 5048I
+  - 5048U
+  - 5048U_EEA
+  - 5048Y
+  - 5048Y_EEA
+  - 5048Y_RU
+  - 5048Y_TR
+  - 5058A
+  - 5058I
+  - 5058I_RU
+  - 5058J
+  - 5058T
+  - 5058Y
+  - 5061A
+  - 5061K
+  - 5061K_EEA
+  - 5061K_RU
+  - 5061K_TR
+  - 5061U
+  - 5061U_EEA
+  - 5061U_TR
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

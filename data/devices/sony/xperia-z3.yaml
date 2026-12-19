@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia Z3
+model_codes:
+  - 401SO
+  - D6603
+  - D6616
+  - D6643
+  - D6646
+  - D6653
+  - SO-01G
+  - SOL26
+release_date: 2014-09
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Sony_Xperia_Z3&oldid=1379526722
+    fields: [release_date]
+    checked: 2026-12-19

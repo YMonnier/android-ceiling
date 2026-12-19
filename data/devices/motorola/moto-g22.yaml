@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Motorola
+name: moto g22
+model_codes:
+  - Lenovo K15 Plus
+  - moto g22
+release_date: 2022-03
+launch_os: 12
+max_os: 12
+max_os_status: final
+os_updates_until:
+security_updates_until: 2025-03
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/motorola-mobility
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Moto_G22&oldid=1361476295
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

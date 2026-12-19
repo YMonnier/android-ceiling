@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia 1 III
+model_codes:
+  - A101SO
+  - SO-51B
+  - SOG03
+  - XQ-BC42
+  - XQ-BC52
+  - XQ-BC62
+  - XQ-BC72
+release_date: 2021-08
+launch_os: 11
+max_os: 13
+max_os_status: final
+os_updates_until:
+security_updates_until: 2023-07
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/sony-xperia
+    fields: [release_date, launch_os, max_os, max_os_status, security_updates_until]
+    checked: 2026-12-19

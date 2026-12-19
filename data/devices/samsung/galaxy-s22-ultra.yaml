@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S22 Ultra
+model_codes:
+  - SC-52C
+  - SCG14
+  - SM-S9080
+  - SM-S908B
+  - SM-S908E
+  - SM-S908N
+  - SM-S908U
+  - SM-S908U1
+  - SM-S908W
+release_date: 2022-02
+launch_os: 12
+max_os: 16
+max_os_status: final
+os_updates_until: 2026-02
+security_updates_until:
+notes: endoflife.date expects security updates until 2027-02.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S22&oldid=1391680185
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

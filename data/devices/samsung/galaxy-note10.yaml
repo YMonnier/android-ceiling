@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note10
+model_codes:
+  - SM-N9700
+  - SM-N970F
+  - SM-N970U
+  - SM-N970U1
+  - SM-N970W
+release_date: 2019-08
+launch_os: 9
+max_os: 12
+max_os_status: final
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_10&oldid=1390179485
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

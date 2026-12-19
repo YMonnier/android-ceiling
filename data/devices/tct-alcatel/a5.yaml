@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCT (Alcatel)
+name: A5
+model_codes:
+  - 5085A
+  - 5085B
+  - 5085D
+  - 5085H
+  - 5085I
+  - 5085J
+  - 5085N
+  - 5085Q
+  - 5085Y
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia 10 V
+model_codes:
+  - A302SO
+  - SO-52D
+  - SOG11
+  - XQ-DC44
+  - XQ-DC54
+  - XQ-DC72
+release_date: 2023-06
+launch_os: 13
+max_os: 15
+max_os_status: final
+os_updates_until:
+security_updates_until: 2026-06
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/sony-xperia
+    fields: [release_date, launch_os, max_os, max_os_status, security_updates_until]
+    checked: 2026-12-19

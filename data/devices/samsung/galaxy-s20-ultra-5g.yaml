@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S20 Ultra 5G
+model_codes:
+  - SCG03
+  - SM-G9880
+  - SM-G988B
+  - SM-G988N
+  - SM-G988Q
+  - SM-G988U
+  - SM-G988U1
+  - SM-G988W
+release_date: 2020-03
+launch_os: 10
+max_os: 13
+max_os_status: final
+os_updates_until:
+security_updates_until: 2025-03
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S20&oldid=1392045530
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

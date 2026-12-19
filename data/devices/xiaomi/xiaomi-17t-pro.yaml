@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Xiaomi
+name: Xiaomi 17T Pro
+model_codes:
+  - 2602EPTC0G
+  - 2602EPTC0R
+  - M025EC
+release_date: 2026-05
+launch_os: 16
+max_os: 17
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Xiaomi_17T&oldid=1388595989
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-19

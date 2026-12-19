@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A50
+model_codes:
+  - SM-A505F
+  - SM-A505FM
+  - SM-A505FN
+  - SM-A505G
+  - SM-A505GN
+  - SM-A505GT
+  - SM-A505N
+  - SM-A505U
+  - SM-A505U1
+  - SM-A505W
+  - SM-A505YN
+  - SM-S506DL
+release_date: 2019-03
+launch_os: 9
+max_os: 11
+max_os_status: final
+os_updates_until: 2022-10
+security_updates_until: 2023-04
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A50&oldid=1390544429
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

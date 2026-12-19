@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Aaztec
+name: THAZ-65/75/86/98/110 PD
+model_codes:
+  - Aaztec-IFP-Series
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

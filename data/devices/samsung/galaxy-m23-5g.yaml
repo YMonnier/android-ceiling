@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy M23 5G
+model_codes:
+  - SM-M236B
+  - SM-M236Q
+release_date: 2022-04
+launch_os: 12
+max_os: 14
+max_os_status: unknown
+os_updates_until:
+security_updates_until: 2026-04
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, security_updates_until, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_M23_5G&oldid=1380482452
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

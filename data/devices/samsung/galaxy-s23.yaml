@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S23
+model_codes:
+  - SC-51D
+  - SCG19
+  - SM-S9110
+  - SM-S911B
+  - SM-S911C
+  - SM-S911N
+  - SM-S911U
+  - SM-S911U1
+  - SM-S911W
+release_date: 2023-02
+launch_os: 13
+max_os: 17
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling. endoflife.date expects Android upgrades until 2027-02. endoflife.date expects security updates until 2028-02."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S23&oldid=1392060212
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

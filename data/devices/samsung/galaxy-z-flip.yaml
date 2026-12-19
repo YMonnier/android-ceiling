@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Z Flip
+model_codes:
+  - SCV47
+  - SM-F7000
+  - SM-F700F
+  - SM-F700N
+  - SM-F700U
+  - SM-F700U1
+  - SM-F700W
+release_date: 2020-02
+launch_os: 10
+max_os: 13
+max_os_status: final
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Z_Flip&oldid=1384924493
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

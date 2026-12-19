@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia 10 VI
+model_codes:
+  - A402SO
+  - SO-52E
+  - SOG14
+  - XQ-ES44
+  - XQ-ES54
+  - XQ-ES72
+release_date: 2024-06
+launch_os: 14
+max_os: 16
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling. endoflife.date expects security updates until 2028-05.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/sony-xperia
+    fields: [release_date, launch_os, max_os, notes]
+    checked: 2026-12-19

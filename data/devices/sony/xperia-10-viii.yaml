@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia 10 VIII
+model_codes:
+  - A602SO
+  - SO-52G
+  - SOG18
+  - XQ-GH44
+  - XQ-GH54
+  - XQ-GH74
+release_date:
+launch_os: 16
+max_os: 16
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Sony_Xperia_10_VIII&oldid=1381216624
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

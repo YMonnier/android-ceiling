@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Lenovo
+name: 55E82,49E82,50U3A,58U3A,70UD30A,60UD30A,80UD30A,65UR30A
+model_codes:
+  - AQUOS 50U3A
+  - AQUOS 65UR30A
+  - AQUOS 70UD30A
+  - AQUOS 70UG30A
+  - AQUOS 70XU30A
+  - LenovoTV 49E82
+  - LenovoTV 55E82
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

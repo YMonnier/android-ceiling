@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note Edge
+model_codes:
+  - SAMSUNG-SM-N915A
+  - SC-01G
+  - SCL24
+  - SM-N9150
+  - SM-N915F
+  - SM-N915FY
+  - SM-N915G
+  - SM-N915K
+  - SM-N915L
+  - SM-N915P
+  - SM-N915R4
+  - SM-N915S
+  - SM-N915T
+  - SM-N915T3
+  - SM-N915V
+  - SM-N915W8
+  - SM-N915X
+release_date: 2014-11
+launch_os: 4
+max_os: 6
+max_os_status: final
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_Edge&oldid=1385460842
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

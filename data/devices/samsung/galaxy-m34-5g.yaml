@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy M34 5G
+model_codes:
+  - SM-M346B
+  - SM-M346B1
+  - SM-M346B2
+release_date: 2023-07
+launch_os: 13
+max_os: 16
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling. endoflife.date expects Android upgrades until 2027-07."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_M34_5G&oldid=1385491071
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

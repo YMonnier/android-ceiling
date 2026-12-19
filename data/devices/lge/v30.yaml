@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: LGE
+name: V30
+model_codes:
+  - LG-AS998
+  - LG-H930
+  - LG-H931
+  - LG-H932
+  - LG-H932PR
+  - LG-H933
+  - LG-LS998
+  - LG-US998
+  - LGM-V300K
+  - LGM-V300L
+  - LGM-V300S
+  - VS996
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

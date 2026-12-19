@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Asus
+name: ROG Phone
+model_codes:
+  - ASUS_Z01QD
+  - ZS600KL
+release_date:
+launch_os: 8
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=ROG_Phone&oldid=1361479473
+    fields: [launch_os]
+    checked: 2026-12-19

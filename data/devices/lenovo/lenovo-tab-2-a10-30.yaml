@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Lenovo
+name: Lenovo TAB 2 A10-30
+model_codes:
+  - Lenovo TB2-X30F
+  - Lenovo TB2-X30F_HFT
+  - Lenovo TB2-X30F_JLC
+  - Lenovo TB2-X30F_SCP
+  - Lenovo TB2-X30F_UK
+  - Lenovo TB2-X30F_YZA
+  - Lenovo TB2-X30L
+  - Lenovo TB2-X30M
+  - Lenovo TB2-X30M_PRC_YZ_A
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

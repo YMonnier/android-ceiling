@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Nokia
+name: Nokia 8 Sirocco
+model_codes:
+  - Nokia 8 Sirocco
+release_date: 2018-04
+launch_os: 8
+max_os: 10
+max_os_status: final
+os_updates_until:
+security_updates_until: 2021-05
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/nokia
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Nokia_8_Sirocco&oldid=1361477850
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

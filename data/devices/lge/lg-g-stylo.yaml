@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: LGE
+name: LG G Stylo
+model_codes:
+  - LG-H630
+  - LG-H630D
+  - LG-H631
+  - LG-H631MX
+  - LG-H634
+  - LG-H635
+  - LG-H635A
+  - LG-H636
+  - LGLS770
+  - LGMS631
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

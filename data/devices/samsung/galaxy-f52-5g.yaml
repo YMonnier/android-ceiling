@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy F52 5G
+model_codes:
+  - SM-E5260
+release_date: 2021-06
+launch_os: 11
+max_os: 13
+max_os_status: unknown
+os_updates_until:
+security_updates_until: 2025-07
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, security_updates_until, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_F52_5G&oldid=1361481825
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

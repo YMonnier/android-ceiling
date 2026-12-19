@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A15 5G
+model_codes:
+  - SM-A1560
+  - SM-A156B
+  - SM-A156E
+  - SM-A156M
+  - SM-A156U
+  - SM-A156U1
+  - SM-A156W
+  - SM-S156V
+release_date: 2023-12
+launch_os: 14
+max_os: 17
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling. endoflife.date expects Android upgrades until 2027-12. endoflife.date expects security updates until 2028-12."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A15&oldid=1392385480
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

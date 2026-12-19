@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note20 Ultra 5G
+model_codes:
+  - SC-53A
+  - SCG06
+  - SM-N9860
+  - SM-N986B
+  - SM-N986N
+  - SM-N986U
+  - SM-N986U1
+  - SM-N986W
+release_date: 2020-08
+launch_os: 10
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until: 2025-09
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_20&oldid=1386001856
+    fields: [launch_os]
+    checked: 2026-12-19

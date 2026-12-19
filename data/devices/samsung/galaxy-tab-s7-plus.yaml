@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Tab S7+
+model_codes:
+  - SM-T970
+  - SM-T975
+  - SM-T975N
+release_date: 2020-08
+launch_os: 10
+max_os: 13
+max_os_status: final
+os_updates_until: 2023-08
+security_updates_until: 2024-08
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-galaxy-tab
+    fields: [release_date, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Tab_S7&oldid=1388532677
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

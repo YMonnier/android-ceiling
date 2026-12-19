@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Compaq
+name: Qtab 10.1 with keyboard
+model_codes:
+  - Qtab 10.1 with keyboard
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

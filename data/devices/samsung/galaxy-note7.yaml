@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note7
+model_codes:
+  - SAMSUNG-SM-N930A
+  - SC-01J
+  - SCV34
+  - SGH-N037
+  - SM-N9300
+  - SM-N930F
+  - SM-N930K
+  - SM-N930L
+  - SM-N930P
+  - SM-N930R4
+  - SM-N930R6
+  - SM-N930R7
+  - SM-N930S
+  - SM-N930T
+  - SM-N930U
+  - SM-N930V
+  - SM-N930VL
+  - SM-N930W8
+  - SM-N930X
+release_date:
+launch_os: 6
+max_os: 6
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_7&oldid=1388735446
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

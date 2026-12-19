@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: HTC
+name: Desire 626s
+model_codes:
+  - 0PM92
+  - HTC 0PM92
+  - HTC Desire 625
+  - HTC Desire 626s
+release_date: 2015-08
+launch_os: 5
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=HTC_Desire_626&oldid=1374110502
+    fields: [release_date, launch_os]
+    checked: 2026-12-19

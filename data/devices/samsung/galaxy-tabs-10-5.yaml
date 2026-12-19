@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy TabS 10.5
+model_codes:
+  - SAMSUNG-SM-T807A
+  - SCT21
+  - SM-T800X
+  - SM-T805
+  - SM-T805C
+  - SM-T805K
+  - SM-T805L
+  - SM-T805M
+  - SM-T805S
+  - SM-T805W
+  - SM-T805Y
+  - SM-T807
+  - SM-T807P
+  - SM-T807R4
+  - SM-T807T
+  - SM-T807V
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

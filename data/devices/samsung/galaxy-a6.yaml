@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A6
+model_codes:
+  - SM-A600A
+  - SM-A600AZ
+  - SM-A600F
+  - SM-A600FN
+  - SM-A600G
+  - SM-A600GN
+  - SM-A600N
+  - SM-A600P
+  - SM-A600T
+  - SM-A600T1
+  - SM-A600U
+release_date: 2018-05
+launch_os: 8
+max_os: 10
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A6&oldid=1382736663
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-19

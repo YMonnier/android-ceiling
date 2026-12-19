@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A3
+model_codes:
+  - SM-A3000
+  - SM-A3009
+  - SM-A300F
+  - SM-A300FU
+  - SM-A300G
+  - SM-A300H
+  - SM-A300M
+  - SM-A300X
+  - SM-A300XU
+  - SM-A300XZ
+  - SM-A300Y
+  - SM-A300YZ
+release_date: 2014-12
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date]
+    checked: 2026-12-19

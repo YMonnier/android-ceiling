@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note3
+model_codes:
+  - SAMSUNG-SM-N900A
+  - SC-01F
+  - SC-02F
+  - SCL22
+  - SM-N900
+  - SM-N9000Q
+  - SM-N9005
+  - SM-N9006
+  - SM-N9007
+  - SM-N9008V
+  - SM-N9009
+  - SM-N900K
+  - SM-N900L
+  - SM-N900P
+  - SM-N900R4
+  - SM-N900S
+  - SM-N900T
+  - SM-N900U
+  - SM-N900V
+  - SM-N900W8
+release_date: 2013-09
+launch_os:
+max_os: 5
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_3&oldid=1392068634
+    fields: [release_date, max_os]
+    checked: 2026-12-19

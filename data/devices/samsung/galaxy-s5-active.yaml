@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S5 Active
+model_codes:
+  - SAMSUNG-SM-G870A
+  - SC-02G
+  - SM-G870F
+  - SM-G870F0
+  - SM-G870W
+release_date: 2014-05
+launch_os: 4
+max_os: 6
+max_os_status: final
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S5&oldid=1384938120
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

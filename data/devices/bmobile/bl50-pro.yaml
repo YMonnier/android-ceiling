@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: BMobile
+name: BL50 Pro
+model_codes:
+  - BL50PRO_TG06HS
+  - BL50PRO_TG07NP
+  - BL50P_TG05
+  - BL50P_TG06
+  - BL50P_TG07
+  - BL50P_TG09
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

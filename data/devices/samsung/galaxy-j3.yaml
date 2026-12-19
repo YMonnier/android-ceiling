@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy J3
+model_codes:
+  - SM-J3109
+  - SM-J320H
+  - SM-J320P
+  - SM-J327R4
+  - SM-J327R6
+  - SM-J327R7
+  - SM-J327U
+  - SM-J3300
+  - SM-J3308
+  - SM-J337R7
+  - SM-J337U
+  - SM-J337VPP
+release_date: 2016-05
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_J3_(2016)&oldid=1380479988
+    fields: [release_date]
+    checked: 2026-12-19

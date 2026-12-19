@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCT (Alcatel)
+name: alcatel 1X
+model_codes:
+  - 5008A
+  - 5008D
+  - 5008D_EEA
+  - 5008T
+  - 5008U
+  - 5008Y
+  - 5008Y_EEA
+  - 5008Y_RU
+  - 5059A
+  - 5059D
+  - 5059D_RU
+  - 5059I
+  - 5059J
+  - 5059T
+  - 5059X
+  - 5059Y
+  - HEYOU3
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

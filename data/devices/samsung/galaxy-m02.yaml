@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy M02
+model_codes:
+  - SM-M022F
+  - SM-M022G
+  - SM-M022M
+release_date: 2021-02
+launch_os: 10
+max_os: 11
+max_os_status: final
+os_updates_until: 2023-02
+security_updates_until: 2024-02
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A02&oldid=1386778427
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

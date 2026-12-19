@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Nokia
+name: Nokia 8.1
+model_codes:
+  - Nokia 8.1
+release_date: 2018-12
+launch_os: 9
+max_os: 11
+max_os_status: final
+os_updates_until:
+security_updates_until: 2021-12
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/nokia
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Nokia_8.1&oldid=1361477856
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

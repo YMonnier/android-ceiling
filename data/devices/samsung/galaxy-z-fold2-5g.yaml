@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Z Fold2 5G
+model_codes:
+  - SM-F9160
+  - SM-F916B
+  - SM-F916N
+  - SM-F916Q
+  - SM-F916U
+  - SM-F916U1
+  - SM-F916W
+release_date: 2020-11
+launch_os: 10
+max_os: 13
+max_os_status: final
+os_updates_until: 2023-11
+security_updates_until: 2024-11
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Z_Fold_2&oldid=1384924562
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

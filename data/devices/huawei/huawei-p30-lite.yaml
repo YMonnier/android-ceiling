@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Huawei
+name: HUAWEI P30 lite
+model_codes:
+  - HWV33
+  - MAR-LX1A
+  - MAR-LX1Am
+  - MAR-LX1B
+  - MAR-LX1M
+  - MAR-LX1Mm
+  - MAR-LX2
+  - MAR-LX2B
+  - MAR-LX2m
+  - MAR-LX3A
+  - MAR-LX3Am
+  - MAR-LX3Bm
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

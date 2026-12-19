@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A5
+model_codes:
+  - SM-A5000
+  - SM-A5009
+  - SM-A500F
+  - SM-A500F1
+  - SM-A500FU
+  - SM-A500G
+  - SM-A500H
+  - SM-A500K
+  - SM-A500L
+  - SM-A500M
+  - SM-A500S
+  - SM-A500W
+  - SM-A500X
+  - SM-A500XZ
+  - SM-A500Y
+  - SM-A500YZ
+release_date: 2014-12
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date]
+    checked: 2026-12-19

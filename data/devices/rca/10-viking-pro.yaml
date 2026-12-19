@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: RCA
+name: 10 Viking Pro
+model_codes:
+  - RCT6303W87DK
+  - RCT6303W87M
+  - RCT6303W87M7
+  - RCT6A03W13M
+  - RCT6K03W13
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCT (Alcatel)
+name: ALCATEL ONETOUCH PIXI 4 (4)
+model_codes:
+  - 4034A
+  - 4034D
+  - 4034E
+  - 4034F
+  - 4034G
+  - 4034X
+  - Alcatel_4034F
+  - DIGICEL DL 1 lite
+  - Orange Rise 34
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

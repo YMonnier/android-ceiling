@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Xiaomi
+name: Xiaomi Pad 6
+model_codes:
+  - 23043RP34C
+  - 23043RP34G
+  - 23043RP34I
+release_date: 2023-04
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Xiaomi_Pad_6&oldid=1376152820
+    fields: [release_date]
+    checked: 2026-12-19

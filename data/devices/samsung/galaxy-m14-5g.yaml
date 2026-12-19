@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy M14 5G
+model_codes:
+  - SM-M146B
+release_date: 2023-04
+launch_os: 13
+max_os: 15
+max_os_status: final
+os_updates_until: 2025-04
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A05&oldid=1392331994
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A5(2016)
+model_codes:
+  - SM-A5100
+  - SM-A5100X
+  - SM-A5108
+  - SM-A510F
+  - SM-A510K
+  - SM-A510L
+  - SM-A510M
+  - SM-A510S
+  - SM-A510X
+  - SM-A510XZ
+  - SM-A510Y
+release_date: 2015-12
+launch_os: 5
+max_os: 7
+max_os_status: final
+os_updates_until:
+security_updates_until: 2019-06
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, security_updates_until, max_os_status]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A5_(2016)&oldid=1380481443
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

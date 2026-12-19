@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: OnePlus
+name: OnePlus Ace 3
+model_codes:
+  - PJE110
+release_date: 2024-02
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=OnePlus_12R&oldid=1386933632
+    fields: [release_date]
+    checked: 2026-12-19

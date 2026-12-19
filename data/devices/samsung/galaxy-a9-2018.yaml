@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A9 (2018)
+model_codes:
+  - SM-A920F
+  - SM-A920N
+release_date: 2018-11
+launch_os: 8
+max_os: 10
+max_os_status: final
+os_updates_until:
+security_updates_until: 2022-06
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A9_(2018)&oldid=1392286296
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

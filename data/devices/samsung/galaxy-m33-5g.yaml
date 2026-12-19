@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy M33 5G
+model_codes:
+  - SM-M336B
+  - SM-M336BU
+release_date: 2022-04
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until: 2025-04
+security_updates_until: 2026-05
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, os_updates_until, security_updates_until]
+    checked: 2026-12-19

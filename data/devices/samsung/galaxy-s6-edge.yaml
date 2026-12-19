@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S6 Edge
+model_codes:
+  - 404SC
+  - SAMSUNG-SM-G925A
+  - SC-04G
+  - SCV31
+  - SM-G9250
+  - SM-G925F
+  - SM-G925I
+  - SM-G925K
+  - SM-G925L
+  - SM-G925P
+  - SM-G925R4
+  - SM-G925R6
+  - SM-G925R7
+  - SM-G925S
+  - SM-G925T
+  - SM-G925V
+  - SM-G925W8
+  - SM-G925X
+release_date: 2015-04
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S6&oldid=1380483121
+    fields: [release_date]
+    checked: 2026-12-19

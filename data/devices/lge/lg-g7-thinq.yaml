@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: LGE
+name: LG G7 ThinQ
+model_codes:
+  - LG-G710
+  - LM-G710
+  - LM-G710N
+  - LM-G710VM
+release_date:
+launch_os: 8
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=LG_G7_ThinQ&oldid=1388192553
+    fields: [launch_os]
+    checked: 2026-12-19

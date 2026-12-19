@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Tab E 8.0
+model_codes:
+  - SAMSUNG-SM-T377A
+  - SM-T375L
+  - SM-T375S
+  - SM-T3777
+  - SM-T377P
+  - SM-T377R4
+  - SM-T377T
+  - SM-T377V
+  - SM-T377W
+release_date: 2016-01
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-galaxy-tab
+    fields: [release_date]
+    checked: 2026-12-19

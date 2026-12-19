@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Motorola
+name: moto g85 5G
+model_codes:
+  - XT2427-4
+  - moto g85 5G
+release_date: 2024-06
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: endoflife.date expects security updates until 2028-06.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/motorola-mobility
+    fields: [release_date, notes]
+    checked: 2026-12-19

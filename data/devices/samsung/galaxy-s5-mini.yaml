@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S5 mini
+model_codes:
+  - SAMSUNG-SM-G800A
+  - SM-G800F
+  - SM-G800H
+  - SM-G800HQ
+  - SM-G800M
+  - SM-G800R4
+  - SM-G800X
+  - SM-G800Y
+release_date: 2014-07
+launch_os:
+max_os: 6
+max_os_status: final
+os_updates_until:
+security_updates_until: 2017-08
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S5_Mini&oldid=1384004271
+    fields: [max_os]
+    checked: 2026-12-19

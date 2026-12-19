@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Nokia
+name: Nokia 5
+model_codes:
+  - TA-1024
+  - TA-1027
+  - TA-1044
+  - TA-1053
+release_date: 2017-07
+launch_os: 7
+max_os: 9
+max_os_status: final
+os_updates_until:
+security_updates_until: 2020-10
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/nokia
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Nokia_5&oldid=1374560921
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

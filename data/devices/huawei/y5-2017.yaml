@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Huawei
+name: Y5 2017
+model_codes:
+  - MYA-AL00
+  - MYA-L02
+  - MYA-L03
+  - MYA-L13
+  - MYA-L22
+  - MYA-L23
+  - MYA-TL00
+  - MYA-U29
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: LGE
+name: LG G5 SE
+model_codes:
+  - LG-H840
+  - LG-H845
+  - LG-H848
+release_date: 2016-04
+launch_os: 6
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=LG_G5&oldid=1387609576
+    fields: [release_date, launch_os]
+    checked: 2026-12-19

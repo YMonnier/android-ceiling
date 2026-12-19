@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Redmi
+name: Redmi 9
+model_codes:
+  - M2004J19G
+  - M2006C3MII
+  - cattail
+  - galahad
+release_date: 2020-06
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Redmi_9&oldid=1386611634
+    fields: [release_date]
+    checked: 2026-12-19

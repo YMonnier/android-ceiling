@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Tab Active4 Pro 5G
+model_codes:
+  - SM-T636B
+  - SM-T636N
+  - SM-T638B
+  - SM-T638U
+release_date: 2022-08
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until: 2025-08
+security_updates_until:
+notes: endoflife.date expects security updates until 2027-08.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-galaxy-tab
+    fields: [release_date, os_updates_until, notes]
+    checked: 2026-12-19

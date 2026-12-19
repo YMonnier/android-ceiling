@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: LGE
+name: V20
+model_codes:
+  - LG-F800K
+  - LG-F800L
+  - LG-F800S
+  - LG-H910
+  - LG-H910PR
+  - LG-H915
+  - LG-H918
+  - LG-H990
+  - LG-LS997
+  - LG-US996
+  - LGV34
+  - VS995
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: LGE
+name: V10
+model_codes:
+  - LG-F600K
+  - LG-F600L
+  - LG-F600S
+  - LG-H900
+  - LG-H900PR
+  - LG-H901
+  - LG-H960
+  - LG-H961AN
+  - LG-H961N
+  - LG-H961S
+  - LG-H962
+  - LG-H968
+  - RS987
+  - VS990
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

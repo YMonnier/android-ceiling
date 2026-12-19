@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A35 5G
+model_codes:
+  - SM-A3560
+  - SM-A356B
+  - SM-A356E
+  - SM-A356N
+  - SM-A356U
+  - SM-A356U1
+  - SM-A356W
+  - SM-S356V
+release_date: 2024-03
+launch_os: 14
+max_os: 17
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling. endoflife.date expects Android upgrades until 2028-03. endoflife.date expects security updates until 2029-03."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A35_5G&oldid=1392331145
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy J5(2016)
+model_codes:
+  - SM-J5108
+  - SM-J510F
+  - SM-J510FN
+  - SM-J510FQ
+  - SM-J510GN
+  - SM-J510H
+  - SM-J510K
+  - SM-J510L
+  - SM-J510MN
+  - SM-J510S
+  - SM-J510UN
+release_date: 2016-04
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until: 2019-08
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, security_updates_until]
+    checked: 2026-12-19

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia XZ
+model_codes:
+  - 601SO
+  - F8331
+  - F8332
+  - SO-01J
+  - SOV34
+release_date: 2016-09
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Sony_Xperia_XZ&oldid=1361536298
+    fields: [release_date]
+    checked: 2026-12-19

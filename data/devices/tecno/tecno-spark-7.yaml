@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Tecno
+name: TECNO SPARK 7
+model_codes:
+  - TECNO KF6
+  - TECNO KF6h
+  - TECNO KF6i
+  - TECNO KF6j
+  - TECNO KF6k
+  - TECNO KF6ks
+  - TECNO KF6m
+  - TECNO KF6n
+  - TECNO PR651
+  - TECNO PR651E
+  - TECNO PR651H
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

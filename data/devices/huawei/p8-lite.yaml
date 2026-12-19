@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Huawei
+name: P8 Lite
+model_codes:
+  - 503HW
+  - ALE-L02
+  - ALE-L21
+  - ALE-L23
+  - Autana LTE
+  - HUAWEI ALE-CL00
+  - HUAWEI ALE-L04
+release_date: 2015-04
+launch_os:
+max_os: 6
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Huawei_P8_lite&oldid=1371069939
+    fields: [release_date, max_os]
+    checked: 2026-12-19
