@@ -45,8 +45,8 @@ Rules:
 | `dist/models.json`  | `BUILD.MODEL` (uppercase) → device id, for lookups |
 
 Both files are published on GitHub Pages on every push to `main`:
-[`devices.json`](https://ymonnier.github.io/android-ceiling/devices.json),
-[`models.json`](https://ymonnier.github.io/android-ceiling/models.json).
+[`devices.json`](https://yseemonnier.com/android-ceiling/devices.json),
+[`models.json`](https://yseemonnier.com/android-ceiling/models.json).
 
 ## Impact report
 
