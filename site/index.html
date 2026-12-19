@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>android-ceiling: which Android version is each device stuck on?</title>
+    <meta
+      name="description"
+      content="Open database of Android devices with their launch and max supported OS versions. Find out which users get stuck when you drop an Android version."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="importmap">
+      { "imports": { "csv-parse/sync": "./vendor/csv-parse-sync.js" } }
+    </script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Open data · CC BY 4.0</p>
+        <h1>android-ceiling</h1>
+        <p class="lede">
+          Every Android device has a <strong>ceiling</strong>: the last major Android version its manufacturer ships.
+          Before you drop an Android version, find out which users can update and which ones are stuck.
+        </p>
+        <nav class="links">
+          <a href="https://github.com/YMonnier/android-ceiling">GitHub</a>
+          <a href="devices.json">devices.json</a>
+          <a href="models.json">models.json</a>
+          <a href="https://github.com/YMonnier/android-ceiling/issues/new?template=device.yml">Add a device</a>
+        </nav>
+        <dl class="tiles" id="db-stats"></dl>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="wrap toolbar-inner">
+        <label for="drop">Drop support for Android ≤</label>
+        <select id="drop"></select>
+        <p class="toolbar-hint" id="drop-hint"></p>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <section aria-labelledby="devices-title">
+        <div class="section-head">
+          <h2 id="devices-title">Devices</h2>
+          <input id="search" type="search" placeholder="Search a name or model (SM-G991B)" autocomplete="off" />
+        </div>
+        <ul class="legend" aria-label="Legend">
+          <li><span class="key key-range"></span>Android versions shipped</li>
+          <li><span class="key key-promised"></span>Ceiling promised, not shipped yet</li>
+          <li><span class="key key-dropped"></span>Versions you drop</li>
+        </ul>
+        <div class="table-scroll">
+          <table class="devices">
+            <thead>
+              <tr>
+                <th scope="col">Device</th>
+                <th scope="col">Model codes</th>
+                <th scope="col" class="num">Released</th>
+                <th scope="col" class="ceiling-col">
+                  <span class="sr-only">Android versions</span>
+                  <div class="axis" id="axis" aria-hidden="true"></div>
+                </th>
+                <th scope="col">If you drop</th>
+                <th scope="col"><span class="sr-only">Edit</span></th>
+              </tr>
+            </thead>
+            <tbody id="device-rows"></tbody>
+          </table>
+        </div>
+        <p class="empty" id="no-match" hidden>
+          No device matches. <a href="https://github.com/YMonnier/android-ceiling/issues/new?template=device.yml">Ask for it</a>
+          or open a pull request.
+        </p>
+      </section>
+
+      <section aria-labelledby="impact-title">
+        <div class="section-head">
+          <h2 id="impact-title">Impact report</h2>
+        </div>
+        <p class="privacy">
+          🔒 Your file is read <strong>in your browser</strong>. Nothing is uploaded.
+        </p>
+
+        <div class="dropzone" id="dropzone">
+          <p>
+            Drop a CSV export here (one row per model and OS version, optional user count), or
+            <label class="file-btn">choose a file<input type="file" id="file" accept=".csv,.tsv,.txt,text/csv" /></label>
+            or <button type="button" class="link-btn" id="sample">try the sample</button>.
+          </p>
+          <p class="muted">Comma, semicolon or tab separated, with a header row.</p>
+        </div>
+
+        <form class="columns" id="columns" hidden>
+          <span class="file-name" id="file-name"></span>
+          <label>Build.MODEL column <select id="col-model"></select></label>
+          <label>OS version column <select id="col-os"></select></label>
+          <label>Users column <select id="col-users"></select></label>
+        </form>
+
+        <p class="error" id="error" role="alert" hidden></p>
+        <div id="report" hidden></div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <p>
+        Every value comes from a listed source; unknown fields stay empty. Code MIT, data CC BY 4.0.
+        Wrong or missing device? <a href="https://github.com/YMonnier/android-ceiling">Contribute on GitHub</a>.
+      </p>
+    </footer>
+
+    <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  </body>
+</html>

@@ -1,4 +1,4 @@
-import { normalizeModel } from './devices.ts';
+import { normalizeModel } from './models.ts';
 import type { Device } from './types.ts';
 
 /** One line of an analytics export: N users on model M running Android V. */
