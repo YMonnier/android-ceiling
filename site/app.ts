@@ -1,4 +1,4 @@
-import { parseUsageCsv } from '../src/csv.ts';
+import { detectDelimiter, parseUsageCsv } from '../src/csv.ts';
 import { analyzeImpact, type Bucket, type ImpactReport, type UsageRow } from '../src/impact.ts';
 import { normalizeModel } from '../src/models.ts';
 import type { Device } from '../src/types.ts';
@@ -206,11 +206,10 @@ function renderDevices(): void {
 // ---------------------------------------------------------------------------
 // Impact report
 
-/** Reads the header row with the same delimiters as parseUsageCsv. */
+/** Reads the header row with the same separator as parseUsageCsv. */
 function readHeaders(text: string): string[] {
   const line = text.replace(/^\uFEFF/, '').split(/\r?\n/).find((l) => l.trim()) ?? '';
-  const delimiter = [',', ';', '\t'].reduce((best, d) => (line.split(d).length > line.split(best).length ? d : best));
-  return line.split(delimiter).map((c) => c.trim().replace(/^"(.*)"$/, '$1'));
+  return line.split(detectDelimiter(text)).map((c) => c.trim().replace(/^"(.*)"$/, '$1'));
 }
 
 function fillColumn(id: string, headers: string[], pattern: RegExp, allowNone: boolean): void {
