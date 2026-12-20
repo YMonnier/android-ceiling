@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Google
+name: Pixel 11 Pro Fold
+model_codes:
+  - Pixel 11 Pro Fold
+release_date: 2026-08
+launch_os: 17
+max_os: 17
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling. endoflife.date expects Android upgrades until 2033-08. endoflife.date expects security updates until 2033-08."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/pixel
+    fields: [release_date, launch_os, max_os, notes]
+    checked: 2026-12-19

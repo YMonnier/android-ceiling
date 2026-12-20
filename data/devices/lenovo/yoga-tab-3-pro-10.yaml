@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Lenovo
+name: YOGA Tab 3 PRO 10”
+model_codes:
+  - Lenovo YT3-X90F
+  - Lenovo YT3-X90L
+  - Lenovo YT3-X90X
+  - Lenovo YT3-X90Y
+  - Lenovo YT3-X90Z
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

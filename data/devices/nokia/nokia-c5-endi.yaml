@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Nokia
+name: Nokia C5 Endi
+model_codes:
+  - Nokia C5 Endi
+release_date:
+launch_os: 10
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Nokia_C_series_(Cricket_Wireless)&oldid=1361478050
+    fields: [launch_os]
+    checked: 2026-12-19

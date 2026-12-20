@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy M52 5G
+model_codes:
+  - SM-M526B
+  - SM-M526BR
+release_date: 2021-10
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until: 2023-10
+security_updates_until: 2025-11
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, os_updates_until, security_updates_until]
+    checked: 2026-12-19

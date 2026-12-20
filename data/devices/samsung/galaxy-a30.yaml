@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A30
+model_codes:
+  - SCV43
+  - SCV43-j
+  - SCV43-u
+  - SM-A305F
+  - SM-A305FN
+  - SM-A305G
+  - SM-A305GN
+  - SM-A305GT
+  - SM-A305N
+  - SM-A305YN
+release_date: 2019-03
+launch_os: 9
+max_os: 11
+max_os_status: final
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A30&oldid=1390541893
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

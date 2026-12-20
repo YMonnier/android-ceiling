@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Motorola
+name: Nexus 6
+model_codes:
+  - Nexus 6
+release_date: 2014-11
+launch_os: 5
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Nexus_6&oldid=1386180009
+    fields: [release_date, launch_os]
+    checked: 2026-12-19

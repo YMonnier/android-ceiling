@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia Z
+model_codes:
+  - C6602
+  - C6603
+  - C6606
+  - C6616
+  - L36h
+release_date: 2013-02
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Sony_Xperia_Z&oldid=1361536366
+    fields: [release_date]
+    checked: 2026-12-19

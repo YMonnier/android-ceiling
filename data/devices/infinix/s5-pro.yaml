@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Infinix
+name: S5 Pro
+model_codes:
+  - Infinix X660
+  - Infinix X660B
+  - Infinix X660C
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

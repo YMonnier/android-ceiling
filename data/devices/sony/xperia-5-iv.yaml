@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia 5 IV
+model_codes:
+  - A204SO
+  - SO-54C
+  - SOG09
+  - XQ-CQ44
+  - XQ-CQ54
+  - XQ-CQ62
+  - XQ-CQ72
+release_date: 2022-09
+launch_os: 12
+max_os: 14
+max_os_status: final
+os_updates_until:
+security_updates_until: 2025-09
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/sony-xperia
+    fields: [release_date, launch_os, max_os, max_os_status, security_updates_until]
+    checked: 2026-12-19

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Lenovo
+name: Lenovo TAB3 8 Plus
+model_codes:
+  - Lenovo TB-8703F
+  - Lenovo TB-8703N
+  - Lenovo TB-8703R
+  - Lenovo TB-8703X
+  - Lenovo TB-8803F
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

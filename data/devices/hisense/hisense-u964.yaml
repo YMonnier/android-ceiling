@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Hisense
+name: Hisense U964
+model_codes:
+  - HWCD100E
+  - Hisense E32 Lite
+  - Hisense T2
+  - Hisense U32
+  - Hisense U40 Lite
+  - Hisense U50 Lite
+  - Hisense U60
+  - Hisense U60 Lite
+  - Hisense U607
+  - Hisense U608
+  - Hisense U61
+  - Hisense U70
+  - Hisense U71
+  - Hisense U964
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

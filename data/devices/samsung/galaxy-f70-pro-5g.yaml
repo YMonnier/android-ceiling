@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy F70 Pro 5G
+model_codes:
+  - SM-E476B
+release_date: 2026-08
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: endoflife.date expects Android upgrades until 2032-07. endoflife.date expects security updates until 2032-07.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, notes]
+    checked: 2026-12-19

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Motorola
+name: moto e13
+model_codes:
+  - SabahLite
+  - moto e13
+release_date: 2023-01
+launch_os: 13
+max_os: 13
+max_os_status: final
+os_updates_until:
+security_updates_until: 2025-01
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/motorola-mobility
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Moto_E13&oldid=1361476220
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

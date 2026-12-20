@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia XA1
+model_codes:
+  - G3112
+  - G3116
+  - G3121
+  - G3123
+  - G3125
+release_date: 2017-03
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Sony_Xperia_XA1&oldid=1382204833
+    fields: [release_date]
+    checked: 2026-12-19

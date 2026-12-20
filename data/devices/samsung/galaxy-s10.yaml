@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S10
+model_codes:
+  - SC-03L
+  - SCV41
+  - SM-G9730
+  - SM-G9738
+  - SM-G973C
+  - SM-G973F
+  - SM-G973N
+  - SM-G973U
+  - SM-G973U1
+  - SM-G973W
+release_date: 2019-02
+launch_os: 9
+max_os: 12
+max_os_status: final
+os_updates_until:
+security_updates_until: 2023-04
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S10&oldid=1386918284
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

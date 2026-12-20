@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Honor
+name: HONOR 50
+model_codes:
+  - NTH-NX9
+release_date: 2021-06
+launch_os: 11
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Honor_50&oldid=1383195838
+    fields: [release_date, launch_os]
+    checked: 2026-12-19

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: LGE
+name: LG G3
+model_codes:
+  - AS985
+  - LG-AS990
+  - LG-D850
+  - LG-D851
+  - LG-D852
+  - LG-D852G
+  - LG-D855
+  - LG-D856
+  - LG-D857
+  - LG-D858
+  - LG-D858HK
+  - LG-D859
+  - LG-F400K
+  - LG-F400L
+  - LG-F400S
+  - LGL24
+  - LGLS990
+  - LGUS990
+  - LGV31
+  - VS985 4G
+release_date: 2014-05
+launch_os: 4
+max_os: 6
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=LG_G3&oldid=1387609783
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-19

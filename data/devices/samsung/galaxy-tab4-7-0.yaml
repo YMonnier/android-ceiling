@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Tab4 7.0
+model_codes:
+  - 403SC
+  - SM-T230
+  - SM-T230NT
+  - SM-T230NU
+  - SM-T230NW
+  - SM-T230NY
+  - SM-T230X
+  - SM-T231
+  - SM-T232
+  - SM-T235
+  - SM-T235Y
+  - SM-T237P
+  - SM-T237V
+  - SM-T239
+  - SM-T2397
+  - SM-T239C
+  - SM-T239M
+release_date: 2014-05
+launch_os: 5
+max_os: 5
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-galaxy-tab
+    fields: [release_date, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Tab_4_7.0&oldid=1390201163
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

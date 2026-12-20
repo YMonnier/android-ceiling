@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note4
+model_codes:
+  - SAMSUNG-SM-N910A
+  - SM-N9100
+  - SM-N9106W
+  - SM-N9108V
+  - SM-N9109W
+  - SM-N910C
+  - SM-N910F
+  - SM-N910G
+  - SM-N910H
+  - SM-N910K
+  - SM-N910L
+  - SM-N910P
+  - SM-N910R4
+  - SM-N910S
+  - SM-N910T
+  - SM-N910T2
+  - SM-N910T3
+  - SM-N910U
+  - SM-N910V
+  - SM-N910W8
+  - SM-N910X
+  - SM-N916K
+release_date: 2014-10
+launch_os: 4
+max_os: 6
+max_os_status: unknown
+os_updates_until:
+security_updates_until: 2017-08
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, security_updates_until, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_4&oldid=1387097508
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Motorola
+name: Moto E with 4G LTE (2nd Gen)
+model_codes:
+  - MotoE2(4G-LTE)
+  - XT1526
+  - XT1528
+  - XT1528O
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

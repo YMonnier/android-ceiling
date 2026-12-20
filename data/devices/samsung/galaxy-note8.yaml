@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note8
+model_codes:
+  - SC-01K
+  - SCV37
+  - SM-N9500
+  - SM-N9508
+  - SM-N950F
+  - SM-N950N
+  - SM-N950U
+  - SM-N950U1
+  - SM-N950W
+  - SM-N950XN
+release_date: 2017-09
+launch_os: 7
+max_os: 9
+max_os_status: final
+os_updates_until:
+security_updates_until: 2021-11
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_8&oldid=1391485661
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

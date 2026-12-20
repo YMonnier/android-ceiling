@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S7
+model_codes:
+  - SAMSUNG-SM-G930A
+  - SAMSUNG-SM-G930AZ
+  - SM-G9300
+  - SM-G9308
+  - SM-G930F
+  - SM-G930K
+  - SM-G930L
+  - SM-G930P
+  - SM-G930R4
+  - SM-G930R6
+  - SM-G930R7
+  - SM-G930S
+  - SM-G930T
+  - SM-G930T1
+  - SM-G930U
+  - SM-G930V
+  - SM-G930VC
+  - SM-G930VL
+  - SM-G930W8
+  - SM-G930X
+release_date: 2016-03
+launch_os: 6
+max_os: 8
+max_os_status: final
+os_updates_until:
+security_updates_until: 2019-06
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S7&oldid=1391125600
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

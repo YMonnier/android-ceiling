@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCT (Alcatel)
+name: Alcatel 1B
+model_codes:
+  - 5002A
+  - 5002B
+  - 5002D
+  - 5002D_EEA
+  - 5002D_RU
+  - 5002D_TR
+  - 5002E
+  - 5002F
+  - 5002F_EEA
+  - 5002H
+  - 5002H_EEA
+  - 5002H_RU
+  - 5002H_TR
+  - 5002I
+  - 5002J
+  - 5002L
+  - 5002M
+  - 5002Q
+  - 5002S
+  - 5002T
+  - 5002U
+  - 5002V
+  - 5002X
+  - 5002X_EEA
+  - 5031A
+  - 5031D
+  - 5031G
+  - 5031J
+  - 5131E
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia 10 Plus
+model_codes:
+  - I3213
+  - I3223
+  - I4213
+  - I4293
+release_date: 2019-02
+launch_os: 9
+max_os: 10
+max_os_status: final
+os_updates_until:
+security_updates_until: 2021-10
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/sony-xperia
+    fields: [release_date, launch_os, max_os, max_os_status, security_updates_until]
+    checked: 2026-12-19

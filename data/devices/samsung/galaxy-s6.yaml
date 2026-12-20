@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S6
+model_codes:
+  - SAMSUNG-SM-G920A
+  - SAMSUNG-SM-G920AZ
+  - SC-05G
+  - SM-G9200
+  - SM-G9208
+  - SM-G9209
+  - SM-G920F
+  - SM-G920I
+  - SM-G920K
+  - SM-G920L
+  - SM-G920P
+  - SM-G920R4
+  - SM-G920R6
+  - SM-G920R7
+  - SM-G920S
+  - SM-G920T
+  - SM-G920T1
+  - SM-G920V
+  - SM-G920W8
+  - SM-G920X
+  - SM-S906L
+  - SM-S907VL
+release_date: 2015-04
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S6&oldid=1380483121
+    fields: [release_date]
+    checked: 2026-12-19

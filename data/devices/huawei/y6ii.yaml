@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Huawei
+name: Y6II
+model_codes:
+  - CAM-L03
+  - CAM-L21
+  - CAM-L23
+  - CAM-L32
+  - CAM-U22
+  - HUAWEI CAM-L03
+  - HUAWEI CAM-L21
+  - HUAWEI CAM-L23
+  - HUAWEI CAM-U22
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

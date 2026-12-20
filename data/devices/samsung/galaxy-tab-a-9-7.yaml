@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Tab A 9.7
+model_codes:
+  - SM-P555
+  - SM-P555C
+  - SM-P555K
+  - SM-P555L
+  - SM-P555S
+  - SM-P555Y
+  - SM-T550X
+  - SM-T555C
+release_date: 2015-05
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-galaxy-tab
+    fields: [release_date]
+    checked: 2026-12-19

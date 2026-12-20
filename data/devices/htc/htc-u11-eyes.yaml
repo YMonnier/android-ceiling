@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: HTC
+name: HTC U11 EYEs
+model_codes:
+  - HTC 2Q4R1
+  - HTC 2Q4R100
+  - HTC 2Q4R300
+  - HTC U11 EYEs
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

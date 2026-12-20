@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCL
+name: TCL L10+
+model_codes:
+  - 5030E_TCL
+  - 5128A
+  - 5128Y
+  - 5130E
+  - 5130G
+  - 5130I
+  - 5130J
+  - 5130K
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

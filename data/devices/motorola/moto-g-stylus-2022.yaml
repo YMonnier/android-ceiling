@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Motorola
+name: moto g stylus (2022)
+model_codes:
+  - moto g stylus (2022)
+release_date: 2022-02
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until: 2024-02
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/motorola-mobility
+    fields: [release_date, security_updates_until]
+    checked: 2026-12-19

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A06
+model_codes:
+  - SM-A065F
+  - SM-A065M
+release_date: 2024-08
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until: 2026-08
+security_updates_until:
+notes: endoflife.date expects security updates until 2028-08.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, os_updates_until, notes]
+    checked: 2026-12-19

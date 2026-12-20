@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Huawei
+name: P8
+model_codes:
+  - HUAWEI GRA-CL00
+  - HUAWEI GRA-CL10
+  - HUAWEI GRA-L09
+  - HUAWEI GRA-TL00
+  - HUAWEI GRA-UL00
+  - HUAWEI GRA-UL10
+release_date: 2015-04
+launch_os: 6
+max_os: 6
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Huawei_P8&oldid=1361692043
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-19

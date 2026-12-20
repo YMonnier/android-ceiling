@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A23
+model_codes:
+  - SM-A235F
+  - SM-A235M
+  - SM-A235N
+release_date: 2022-03
+launch_os: 12
+max_os: 14
+max_os_status: final
+os_updates_until: 2025-03
+security_updates_until: 2026-05
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A23&oldid=1392333348
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A51 5G
+model_codes:
+  - SC-54A
+  - SCG07
+  - SM-A5160
+  - SM-A516B
+  - SM-A516N
+  - SM-A516U
+  - SM-A516U1
+  - SM-A516V
+release_date: 2020-08
+launch_os: 10
+max_os: 13
+max_os_status: final
+os_updates_until:
+security_updates_until: 2024-06
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A51&oldid=1388866913
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

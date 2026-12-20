@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Oppo
+name: N3
+model_codes:
+  - N5206
+  - N5207
+  - N5209
+release_date: 2014-10
+launch_os: 4
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Oppo_N3&oldid=1390570521
+    fields: [release_date, launch_os]
+    checked: 2026-12-19

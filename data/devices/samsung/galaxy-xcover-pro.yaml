@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy XCover Pro
+model_codes:
+  - SM-G715FN
+release_date: 2020-01
+launch_os: 10
+max_os: 13
+max_os_status: final
+os_updates_until: 2023-01
+security_updates_until: 2024-01
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Xcover_Pro&oldid=1378548511
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

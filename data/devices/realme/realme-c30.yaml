@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: realme
+name: realme C30
+model_codes:
+  - RMX3581
+  - RMX3623
+release_date: 2022-06
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Realme_C30&oldid=1361479645
+    fields: [release_date]
+    checked: 2026-12-19

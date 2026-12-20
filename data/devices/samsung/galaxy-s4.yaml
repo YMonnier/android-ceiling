@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S4
+model_codes:
+  - GT-I9500
+  - GT-I9505
+  - GT-I9505X
+  - GT-I9506
+  - GT-I9507
+  - GT-I9507V
+  - GT-I9508
+  - GT-I9508C
+  - GT-I9508V
+  - GT-I9515
+  - GT-I9515L
+  - SAMSUNG-SGH-I337
+  - SAMSUNG-SGH-I337Z
+  - SC-04E
+  - SCH-I545
+  - SCH-I545L
+  - SCH-I545PP
+  - SCH-I959
+  - SCH-R970
+  - SCH-R970C
+  - SCH-R970X
+  - SGH-I337M
+  - SGH-M919
+  - SGH-M919N
+  - SGH-M919V
+  - SGH-S970G
+  - SHV-E300K
+  - SHV-E300L
+  - SHV-E300S
+  - SHV-E330K
+  - SHV-E330L
+  - SM-S975L
+  - SPH-L720
+  - SPH-L720T
+release_date: 2013-04
+launch_os: 4
+max_os: 5
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S4&oldid=1388630329
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-19

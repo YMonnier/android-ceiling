@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S25
+model_codes:
+  - SC-51F
+  - SCG31
+  - SM-S9310
+  - SM-S931B
+  - SM-S931N
+  - SM-S931Q
+  - SM-S931U
+  - SM-S931U1
+  - SM-S931W
+  - SM-S931Z
+release_date: 2025-02
+launch_os: 15
+max_os: 17
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling. endoflife.date expects Android upgrades until 2032-02. endoflife.date expects security updates until 2032-02."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S25&oldid=1390330309
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

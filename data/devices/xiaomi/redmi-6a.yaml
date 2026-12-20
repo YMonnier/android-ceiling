@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Xiaomi
+name: Redmi 6A
+model_codes:
+  - Redmi 6A
+release_date:
+launch_os: 8
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Redmi_6A&oldid=1391119016
+    fields: [launch_os]
+    checked: 2026-12-19

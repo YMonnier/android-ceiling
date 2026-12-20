@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Tab A
+model_codes:
+  - SM-P355C
+  - SM-P355M
+  - SM-P555M
+  - SM-T355C
+  - SM-T387R4
+  - SM-T510
+  - SM-T515
+  - SM-T515N
+  - SM-T517
+  - SM-T517P
+  - SM-T555
+  - SM-T587P
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Archos
+name: ARCHOS
+model_codes:
+  - ARCHOS T96 WIFI_EEA_V2
+  - Archos Access 101 Wifi
+  - Archos Access 57 3G
+  - Archos Core 101 3G v5
+  - Archos Hello 10
+  - Archos Oxygen 68XL
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

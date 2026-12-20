@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: HTC
+name: Desire 12+
+model_codes:
+  - HTC 2Q5W1
+  - HTC 2Q5W2
+  - HTC Desire 12+
+  - HTC ZQ5W10000
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

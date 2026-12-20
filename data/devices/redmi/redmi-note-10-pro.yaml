@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Redmi
+name: Redmi Note 10 Pro
+model_codes:
+  - 21061110AG
+  - M2101K6G
+  - M2101K6P
+  - M2104K10AC
+release_date: 2021-03
+launch_os: 11
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Redmi_Note_10&oldid=1374582320
+    fields: [release_date, launch_os]
+    checked: 2026-12-19

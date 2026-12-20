@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia 5 V
+model_codes:
+  - SO-53D
+  - SOG12
+  - XQ-DE44
+  - XQ-DE54
+  - XQ-DE72
+release_date: 2023-09
+launch_os: 13
+max_os: 15
+max_os_status: final
+os_updates_until:
+security_updates_until: 2026-08
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/sony-xperia
+    fields: [release_date, launch_os, max_os, max_os_status, security_updates_until]
+    checked: 2026-12-19

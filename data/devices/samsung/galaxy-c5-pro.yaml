@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy C5 Pro
+model_codes:
+  - SM-C5010
+  - SM-C5018
+release_date: 2017-03
+launch_os: 6
+max_os: 8
+max_os_status: final
+os_updates_until:
+security_updates_until: 2018-10
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_C5&oldid=1361481500
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

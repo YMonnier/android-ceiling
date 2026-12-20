@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCT (Alcatel)
+name: Alcatel 3L
+model_codes:
+  - 5029D
+  - 5029D_EEA
+  - 5029D_RU
+  - 5029D_TR
+  - 5029F
+  - 5029Y
+  - 5029Y_EEA
+  - 5029Y_RU
+  - 5034D
+  - 5034D_EEA
+  - 5034D_RU
+  - 5039D
+  - 5039D_EEA
+  - 5039D_RU
+  - 5039U
+  - 5039Y_RU
+  - 6056A
+  - 6056D
+  - 6056D_EEA
+  - 6056D_RU
+  - 6056D_TR
+  - 6056H
+  - 6056H_EEA
+  - 6056H_RU
+  - 6056H_TR
+  - Alpha 20
+  - HEYOU5
+  - HEYOU50
+  - HEYOU60
+  - TECTOY
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

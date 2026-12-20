@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Z Fold3 5G
+model_codes:
+  - SC-55B
+  - SCG11
+  - SM-F9260
+  - SM-F926B
+  - SM-F926N
+  - SM-F926U
+  - SM-F926U1
+  - SM-F926W
+release_date: 2021-08
+launch_os: 11
+max_os: 15
+max_os_status: final
+os_updates_until: 2025-08
+security_updates_until: 2026-09
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Z_Fold_3&oldid=1384924569
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

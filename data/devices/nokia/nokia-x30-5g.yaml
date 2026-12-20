@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Nokia
+name: Nokia X30 5G
+model_codes:
+  - Nokia X30 5G
+release_date: 2022-09
+launch_os: 12
+max_os: 14
+max_os_status: final
+os_updates_until:
+security_updates_until: 2026-01
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/nokia
+    fields: [release_date, max_os_status, security_updates_until]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Nokia_X30&oldid=1361478664
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

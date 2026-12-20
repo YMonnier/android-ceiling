@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Note Fan Edition
+model_codes:
+  - SM-N935F
+  - SM-N935K
+  - SM-N935L
+  - SM-N935S
+release_date: 2017-07
+launch_os: 7
+max_os: 9
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_FE&oldid=1383294957
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-19

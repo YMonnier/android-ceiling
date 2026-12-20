@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia XZ Premium
+model_codes:
+  - G8141
+  - G8142
+  - G8188
+  - SO-04J
+release_date: 2017-06
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Sony_Xperia_XZ_Premium&oldid=1369323847
+    fields: [release_date]
+    checked: 2026-12-19

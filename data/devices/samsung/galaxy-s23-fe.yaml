@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy S23 FE
+model_codes:
+  - SCG24
+  - SM-S7110
+  - SM-S711B
+  - SM-S711N
+  - SM-S711U
+  - SM-S711U1
+  - SM-S711W
+release_date: 2023-10
+launch_os:
+max_os: 17
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling. endoflife.date expects security updates until 2028-10."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S23&oldid=1392060212
+    fields: [max_os]
+    checked: 2026-12-19

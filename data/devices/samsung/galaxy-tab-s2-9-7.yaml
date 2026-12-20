@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy Tab S2 9.7
+model_codes:
+  - SAMSUNG-SM-T817A
+  - SAMSUNG-SM-T818A
+  - SM-T810X
+  - SM-T815N0
+  - SM-T817
+  - SM-T817P
+  - SM-T817R4
+  - SM-T817T
+  - SM-T817V
+  - SM-T817W
+  - SM-T818
+  - SM-T818T
+  - SM-T818W
+release_date: 2015-09
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-galaxy-tab
+    fields: [release_date]
+    checked: 2026-12-19

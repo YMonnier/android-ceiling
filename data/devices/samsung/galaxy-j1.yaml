@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy J1
+model_codes:
+  - SAMSUNG-SM-J120A
+  - SAMSUNG-SM-J120AZ
+  - SM-J100F
+  - SM-J100FN
+  - SM-J100G
+  - SM-J100H
+  - SM-J100M
+  - SM-J100ML
+  - SM-J100MU
+  - SM-J100VPP
+  - SM-J100Y
+  - SM-J120FN
+  - SM-J120M
+  - SM-J120P
+  - SM-J120W
+  - SM-S120VL
+  - SM-S777C
+release_date: 2015-02
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date]
+    checked: 2026-12-19

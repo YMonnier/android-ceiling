@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A14 5G
+model_codes:
+  - SM-A146B
+  - SM-A146M
+  - SM-A146P
+  - SM-A146U
+  - SM-A146U1
+  - SM-A146W
+  - SM-S146VL
+release_date: 2023-01
+launch_os: 13
+max_os: 15
+max_os_status: final
+os_updates_until: 2025-01
+security_updates_until:
+notes: endoflife.date expects security updates until 2027-01.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, max_os_status, os_updates_until, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A14&oldid=1392333118
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

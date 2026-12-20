@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: TCT (Alcatel)
+name: Alcatel 3
+model_codes:
+  - 5029E
+  - 5052A
+  - 5052D
+  - 5052D_EEA
+  - 5052D_RU
+  - 5052Y
+  - 5052Y_EEA
+  - 5053A
+  - 5053D
+  - 5053D_EEA
+  - 5053K
+  - 5053K_EEA
+  - 5053K_RU
+  - 5053Y
+  - 5053Y_EEA
+  - 5053Y_RU
+  - Orange Dive 73
+release_date:
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19

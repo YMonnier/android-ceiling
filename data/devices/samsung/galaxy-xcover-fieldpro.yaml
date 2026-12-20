@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy XCover FieldPro
+model_codes:
+  - SM-G889A
+  - SM-G889G
+  - SM-G889YB
+release_date: 2020-04
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until: 2022-10
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, os_updates_until]
+    checked: 2026-12-19

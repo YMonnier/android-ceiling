@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A57 5G
+model_codes:
+  - SC-54G
+  - SM-A5760
+  - SM-A576B
+  - SM-A576Q
+  - SM-A576U
+  - SM-A576U1
+  - SM-A576W
+  - SM-A576Z
+release_date: 2026-04
+launch_os: 16
+max_os: 17
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: "Still receiving Android upgrades as of 2026-12-19: max_os is the latest version shipped so far, not the ceiling. endoflife.date expects Android upgrades until 2032-04. endoflife.date expects security updates until 2032-04."
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, notes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A57_5G&oldid=1392330530
+    fields: [launch_os, max_os]
+    checked: 2026-12-19

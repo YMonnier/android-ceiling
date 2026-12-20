@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Xiaomi
+name: Xiaomi 11T Pro
+model_codes:
+  - 2107113SG
+  - 2107113SI
+  - 2107113SR
+release_date: 2021-09
+launch_os: 11
+max_os: 14
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes: max_os is the latest version listed by the sources as of 2026-12-19, not necessarily the ceiling.
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Xiaomi_11T&oldid=1361537193
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-19

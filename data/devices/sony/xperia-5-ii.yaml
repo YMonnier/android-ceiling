@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Sony
+name: Xperia 5 II
+model_codes:
+  - A002SO
+  - SO-52A
+  - SOG02
+  - XQ-AS42
+  - XQ-AS52
+  - XQ-AS62
+  - XQ-AS72
+release_date: 2020-10
+launch_os: 10
+max_os: 12
+max_os_status: final
+os_updates_until:
+security_updates_until: 2022-10
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/sony-xperia
+    fields: [release_date, launch_os, max_os, max_os_status, security_updates_until]
+    checked: 2026-12-19

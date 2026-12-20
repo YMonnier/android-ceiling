@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Samsung
+name: Galaxy A03s
+model_codes:
+  - SM-A037F
+  - SM-A037G
+  - SM-A037M
+  - SM-A037U
+  - SM-A037U1
+  - SM-A037W
+  - SM-S134DL
+  - SM-S135DL
+release_date: 2021-08
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until: 2025-10
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/samsung-mobile
+    fields: [release_date, security_updates_until]
+    checked: 2026-12-19

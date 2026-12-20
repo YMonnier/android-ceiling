@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: Nokia
+name: Nokia G11
+model_codes:
+  - Nokia G11
+release_date: 2022-03
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until: 2025-05
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://endoflife.date/nokia
+    fields: [release_date, security_updates_until]
+    checked: 2026-12-19

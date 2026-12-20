@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/device.schema.json
+manufacturer: HTC
+name: U11
+model_codes:
+  - 2PZC5
+  - 601HT
+  - HTC U-3w
+  - HTC U11
+  - HTC_U-3u
+  - HTV33
+release_date: 2017-06
+launch_os:
+max_os:
+max_os_status: unknown
+os_updates_until:
+security_updates_until:
+notes:
+sources:
+  - url: https://storage.googleapis.com/play_public/supported_devices.csv
+    fields: [manufacturer, name, model_codes]
+    checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=HTC_U11&oldid=1382772087
+    fields: [release_date]
+    checked: 2026-12-19
