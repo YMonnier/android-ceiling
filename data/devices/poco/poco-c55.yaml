@@ -3,14 +3,17 @@ manufacturer: POCO
 name: POCO C55
 model_codes:
   - 22127PC95I
-release_date:
-launch_os:
-max_os:
+release_date: 2023-02
+launch_os: 12
+max_os: 14
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes:
+notes: max_os is the latest version listed by the sources as of 2026-12-20, not necessarily the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=Redmi_12C&oldid=45659117
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-20

@@ -10,8 +10,8 @@ model_codes:
   - SM-N981W
 release_date: 2020-08
 launch_os: 10
-max_os:
-max_os_status: unknown
+max_os: 13
+max_os_status: final
 os_updates_until: 2023-08
 security_updates_until: 2025-09
 notes:
@@ -20,8 +20,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/samsung-mobile
-    fields: [release_date, os_updates_until, security_updates_until]
-    checked: 2026-12-19
-  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_20&oldid=1386001856
-    fields: [launch_os]
-    checked: 2026-12-19
+    fields: [release_date, os_updates_until, security_updates_until, max_os_status]
+    checked: 2026-12-20
+  - url: https://uk.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_20&oldid=47915758
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

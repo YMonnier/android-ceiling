@@ -7,15 +7,18 @@ model_codes:
   - SM-A035M
 release_date: 2022-01
 launch_os:
-max_os:
+max_os: 13
 max_os_status: unknown
 os_updates_until:
 security_updates_until: 2026-02
-notes:
+notes: "Still receiving Android upgrades as of 2026-12-20: max_os is the latest version shipped so far, not the ceiling."
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/samsung-mobile
-    fields: [release_date, security_updates_until]
-    checked: 2026-12-19
+    fields: [release_date, security_updates_until, notes]
+    checked: 2026-12-20
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A03&oldid=1386778603
+    fields: [max_os]
+    checked: 2026-12-20

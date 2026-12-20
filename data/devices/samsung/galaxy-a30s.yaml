@@ -7,9 +7,9 @@ model_codes:
   - SM-A307GN
   - SM-A307GT
 release_date: 2019-09
-launch_os:
-max_os:
-max_os_status: unknown
+launch_os: 9
+max_os: 11
+max_os_status: final
 os_updates_until:
 security_updates_until:
 notes:
@@ -18,5 +18,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/samsung-mobile
-    fields: [release_date]
-    checked: 2026-12-19
+    fields: [release_date, max_os_status]
+    checked: 2026-12-20
+  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A30s&oldid=1380481512
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

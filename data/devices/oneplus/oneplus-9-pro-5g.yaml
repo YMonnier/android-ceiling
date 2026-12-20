@@ -8,7 +8,7 @@ model_codes:
   - LE2125
   - LE2127
 release_date:
-launch_os:
+launch_os: 11
 max_os:
 max_os_status: unknown
 os_updates_until:
@@ -18,3 +18,6 @@ sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=OnePlus_9&oldid=1382784937
+    fields: [launch_os]
+    checked: 2026-12-20

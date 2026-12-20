@@ -4,9 +4,9 @@ name: Nokia C20 Plus
 model_codes:
   - Nokia C20 Plus
 release_date: 2021-06
-launch_os:
-max_os:
-max_os_status: unknown
+launch_os: 11
+max_os: 11
+max_os_status: final
 os_updates_until:
 security_updates_until: 2023-09
 notes:
@@ -15,5 +15,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/nokia
-    fields: [release_date, security_updates_until]
-    checked: 2026-12-19
+    fields: [release_date, security_updates_until, max_os_status]
+    checked: 2026-12-20
+  - url: https://uk.wikipedia.org/w/index.php?title=Nokia_C20&oldid=47806042
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

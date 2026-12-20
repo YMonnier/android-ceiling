@@ -5,11 +5,11 @@ model_codes:
   - XIG02
 release_date: 2021-08
 launch_os: 11
-max_os:
+max_os: 13
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes:
+notes: max_os is the latest version listed by the sources as of 2026-12-20, not necessarily the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
@@ -17,3 +17,6 @@ sources:
   - url: https://en.wikipedia.org/w/index.php?title=Redmi_Note_10&oldid=1374582320
     fields: [release_date, launch_os]
     checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=Redmi_Note_10_5G&oldid=47716549
+    fields: [max_os]
+    checked: 2026-12-20

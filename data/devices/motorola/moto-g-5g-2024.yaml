@@ -5,7 +5,7 @@ model_codes:
   - moto g 5G - 2024
 release_date: 2024-03
 launch_os:
-max_os:
+max_os: 14
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
@@ -17,3 +17,6 @@ sources:
   - url: https://endoflife.date/motorola-mobility
     fields: [release_date, notes]
     checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=Moto_G_(2024)&oldid=48454121
+    fields: [max_os]
+    checked: 2026-12-20

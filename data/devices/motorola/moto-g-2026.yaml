@@ -4,8 +4,8 @@ name: moto g - 2026
 model_codes:
   - moto g - 2026
 release_date: 2025-12
-launch_os:
-max_os:
+launch_os: 16
+max_os: 16
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
@@ -17,3 +17,6 @@ sources:
   - url: https://endoflife.date/motorola-mobility
     fields: [release_date, notes]
     checked: 2026-12-19
+  - url: https://es.wikipedia.org/w/index.php?title=Moto_G_2026&oldid=175472971
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

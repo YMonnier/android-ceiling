@@ -20,8 +20,8 @@ model_codes:
   - SM-A500YZ
 release_date: 2014-12
 launch_os:
-max_os:
-max_os_status: unknown
+max_os: 6
+max_os_status: final
 os_updates_until:
 security_updates_until:
 notes:
@@ -30,5 +30,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/samsung-mobile
-    fields: [release_date]
-    checked: 2026-12-19
+    fields: [release_date, max_os_status]
+    checked: 2026-12-20
+  - url: https://es.wikipedia.org/w/index.php?title=Samsung_Galaxy_A5_(2015)&oldid=172096958
+    fields: [max_os]
+    checked: 2026-12-20

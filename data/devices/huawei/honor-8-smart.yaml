@@ -3,14 +3,17 @@ manufacturer: Huawei
 name: Honor 8 Smart
 model_codes:
   - VEN-L22
-release_date:
-launch_os:
-max_os:
+release_date: 2016-04
+launch_os: 6
+max_os: 7
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes:
+notes: max_os is the latest version listed by the sources as of 2026-12-20, not necessarily the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=Huawei_P9_lite&oldid=48490344
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-20

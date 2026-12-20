@@ -4,7 +4,7 @@ name: Zenfone 9
 model_codes:
   - ASUS_AI2202
 release_date: 2022-09
-launch_os:
+launch_os: 12
 max_os:
 max_os_status: unknown
 os_updates_until:
@@ -15,5 +15,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Asus_ZenFone_9&oldid=1361472621
-    fields: [release_date]
-    checked: 2026-12-19
+    fields: [release_date, launch_os]
+    checked: 2026-12-20

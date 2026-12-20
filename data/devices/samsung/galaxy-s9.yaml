@@ -13,8 +13,8 @@ model_codes:
   - SM-G960W
 release_date: 2018-03
 launch_os: 8
-max_os:
-max_os_status: unknown
+max_os: 10
+max_os_status: final
 os_updates_until:
 security_updates_until: 2022-04
 notes:
@@ -23,8 +23,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/samsung-mobile
-    fields: [release_date, security_updates_until]
-    checked: 2026-12-19
-  - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S9&oldid=1390383675
-    fields: [launch_os]
-    checked: 2026-12-19
+    fields: [release_date, security_updates_until, max_os_status]
+    checked: 2026-12-20
+  - url: https://es.wikipedia.org/w/index.php?title=Samsung_Galaxy_S9&oldid=161506860
+    fields: [launch_os, max_os]
+    checked: 2026-12-20
