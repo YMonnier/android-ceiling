@@ -6,6 +6,8 @@ import type { Device } from '../src/types.ts';
 const REPO = 'https://github.com/YMonnier/android-ceiling';
 const DEFAULT_DROP = 11;
 const TOP_MODELS = 10;
+/** Rows rendered at once: the database has thousands of devices. Search narrows it down. */
+const MAX_ROWS = 200;
 
 // ---------------------------------------------------------------------------
 // DOM helpers (no innerHTML: device data and CSV content are never parsed as HTML)
@@ -86,7 +88,10 @@ type Verdict = { kind: 'good' | 'critical' | 'unknown' | 'none'; label: string }
 function verdict(d: Device): Verdict {
   if (d.launch_os != null && d.launch_os > dropUpTo) return { kind: 'none', label: 'Not affected' };
   if (d.max_os == null) return { kind: 'unknown', label: 'Ceiling unknown' };
-  if (d.max_os > dropUpTo) return { kind: 'good', label: `Can update to ${d.max_os}` };
+  if (d.max_os > dropUpTo) {
+    return { kind: 'good', label: d.max_os_status === 'unknown' ? `Can update to ${d.max_os}+` : `Can update to ${d.max_os}` };
+  }
+  if (d.max_os_status === 'unknown') return { kind: 'unknown', label: `${d.max_os} so far, ceiling unknown` };
   return { kind: 'critical', label: `Stuck on ${d.max_os}` };
 }
 
@@ -132,8 +137,9 @@ function ceilingCell(d: Device): HTMLDivElement {
   cell.append(h('div', { class: 'dropped', style: `width:${width(dropUpTo - scale.lo + 1)}%` }));
   for (let v = scale.lo + 1; v <= scale.hi; v++) cell.append(h('div', { class: 'tick', style: `left:${left(v)}%` }));
 
-  const from = d.launch_os ?? d.max_os;
-  const to = d.max_os ?? d.launch_os;
+  const clamp = (v: number | null | undefined) => (v == null ? v : Math.max(scale.lo, v));
+  const from = clamp(d.launch_os ?? d.max_os);
+  const to = clamp(d.max_os ?? d.launch_os);
   if (from != null && to != null) {
     if (d.max_os != null) {
       const cls = d.max_os_status === 'promised' ? 'range promised' : 'range';
@@ -142,7 +148,13 @@ function ceilingCell(d: Device): HTMLDivElement {
       cell.append(h('div', { class: 'dot', style: `left:${left(from) + width(0.5)}%` }));
     }
     const label =
-      d.max_os == null ? 'max ?' : d.max_os_status === 'promised' ? `${d.max_os} promised` : String(d.max_os);
+      d.max_os == null
+        ? 'max ?'
+        : d.max_os_status === 'promised'
+          ? `${d.max_os} promised`
+          : d.max_os_status === 'unknown'
+            ? `${d.max_os}+`
+            : String(d.max_os);
     cell.append(h('span', { class: 'end-label', style: `left:${left(to + 1)}%` }, label));
   } else {
     cell.append(h('span', { class: 'end-label', style: 'left:0' }, 'No data yet'));
@@ -156,7 +168,14 @@ function ceilingCell(d: Device): HTMLDivElement {
       ['Model codes', d.model_codes.join(', ')],
       ['Released', d.release_date ?? 'unknown'],
       ['Launched with', d.launch_os != null ? `Android ${d.launch_os}` : 'unknown'],
-      ['Ceiling', d.max_os != null ? `Android ${d.max_os} (${d.max_os_status})` : 'unknown'],
+      [
+        'Ceiling',
+        d.max_os == null
+          ? 'unknown'
+          : d.max_os_status === 'unknown'
+            ? `at least Android ${d.max_os}`
+            : `Android ${d.max_os} (${d.max_os_status})`,
+      ],
       ['OS updates until', d.os_updates_until ?? 'unknown'],
       ['Security until', d.security_updates_until ?? 'unknown'],
       ['Sources', String(d.sources.length)],
@@ -176,7 +195,7 @@ function renderDevices(): void {
   );
 
   $('device-rows').replaceChildren(
-    ...matches.map((d) => {
+    ...matches.slice(0, MAX_ROWS).map((d) => {
       const v = verdict(d);
       return h(
         'tr',
@@ -195,6 +214,9 @@ function renderDevices(): void {
     }),
   );
   $('no-match').hidden = matches.length > 0;
+  const more = $('more-rows');
+  more.hidden = matches.length <= MAX_ROWS;
+  more.textContent = `Showing ${MAX_ROWS} of ${fmt.format(matches.length)} devices. Search a name or model code to find others.`;
 
   const counts = { good: 0, critical: 0, unknown: 0, none: 0 };
   for (const d of devices) counts[verdict(d).kind]++;
@@ -377,10 +399,17 @@ async function readFile(file: File): Promise<void> {
 
 async function main(): Promise<void> {
   const response = await fetch('devices.json');
-  devices = (await response.json()) as Device[];
+  // Most useful first: devices with a known max OS, newest releases first.
+  devices = ((await response.json()) as Device[]).sort(
+    (a, b) =>
+      Number(b.max_os != null) - Number(a.max_os != null) ||
+      (b.release_date ?? '').localeCompare(a.release_date ?? '') ||
+      a.id.localeCompare(b.id),
+  );
 
   const versions = devices.flatMap((d) => [d.launch_os, d.max_os]).filter((v): v is number => v != null);
-  scale = { lo: Math.min(DEFAULT_DROP, ...versions) - 2, hi: Math.max(DEFAULT_DROP, ...versions) + 1 };
+  // Start at Android 4: older devices are rare and would squeeze the axis (their bars start at the edge).
+  scale = { lo: Math.max(4, Math.min(DEFAULT_DROP, ...versions) - 2), hi: Math.max(DEFAULT_DROP, ...versions) + 1 };
 
   renderStats();
   renderDropSelect();

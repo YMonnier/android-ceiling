@@ -35,6 +35,8 @@ Rules:
 
 - **Every value has a source.** Unknown? Leave it empty, never guess.
 - `max_os_status: final` means updates are over. `promised` means the manufacturer committed to it but has not shipped it yet.
+  `unknown` means `max_os` is the latest version known so far: the device gets **at least** that version.
+  In the impact report such a device counts as "can update" above `max_os`, and as "unknown" (never "stuck") at or below it.
 - The schema is in [`schema/device.schema.json`](schema/device.schema.json). VS Code with the YAML extension validates as you type.
 
 `npm run build` generates:

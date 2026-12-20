@@ -27,9 +27,9 @@ export interface ImpactReport {
   affectedUsers: number;
   /** Device can reach Android > dropUpTo: users can update. */
   upgradable: Bucket;
-  /** Device max OS is <= dropUpTo: users are stuck. */
+  /** Device ceiling (final or promised max OS) is <= dropUpTo: users are stuck. */
   stuck: Bucket;
-  /** Model missing from the database, or max OS unknown. */
+  /** Model missing from the database, max OS unknown, or only known to be <= dropUpTo so far. */
   unknown: Bucket;
   /** Rows whose OS version could not be parsed. */
   ignoredRows: number;
@@ -68,8 +68,16 @@ export function analyzeImpact(rows: UsageRow[], devices: Device[], dropUpTo: num
 
     const key = normalizeModel(row.model);
     const device = index.get(key);
+    // With status `unknown`, max_os is only a lower bound (latest version known so far):
+    // above X the user can update, at or below X we can't tell.
     const bucket =
-      device?.max_os == null ? buckets.unknown : device.max_os > dropUpTo ? buckets.upgradable : buckets.stuck;
+      device?.max_os == null
+        ? buckets.unknown
+        : device.max_os > dropUpTo
+          ? buckets.upgradable
+          : device.max_os_status === 'unknown'
+            ? buckets.unknown
+            : buckets.stuck;
 
     const entry = bucket.get(key) ?? {
       model: row.model.trim(),

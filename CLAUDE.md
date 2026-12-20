@@ -30,8 +30,10 @@ plus an impact report: "if we drop Android <= X, how many users can update vs. a
 - `model_codes` = `Build.MODEL` values (e.g. `SM-G991B`, `Pixel 5`), matched case-insensitively.
 - OS versions are **major** Android versions (integers), not API levels.
 - `--drop X` means support is dropped for Android ≤ X. Affected user on device D:
-  `max_os > X` → can update, `max_os ≤ X` → stuck, model missing or `max_os` null → unknown.
-- `max_os_status`: `final` (no more major updates) · `promised` (official policy, not shipped yet) · `unknown`.
+  `max_os > X` → can update, `max_os ≤ X` with status `final`/`promised` → stuck,
+  `max_os ≤ X` with status `unknown`, model missing or `max_os` null → unknown.
+- `max_os_status`: `final` (no more major updates) · `promised` (official policy, not shipped yet) · `unknown`
+  (`max_os` is only the latest version known so far: a lower bound of the ceiling).
   `final`/`promised` require `max_os`.
 
 ## Commands

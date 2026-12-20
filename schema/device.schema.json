@@ -38,7 +38,7 @@
     },
     "max_os_status": {
       "enum": ["final", "promised", "unknown"],
-      "description": "final: OS updates are over, max_os is the ceiling. promised: the manufacturer committed to max_os but has not shipped it yet. unknown: no reliable info."
+      "description": "final: OS updates are over, max_os is the ceiling. promised: the manufacturer committed to max_os but has not shipped it yet. unknown: the ceiling is not known; max_os, if set, is the latest version known so far (a lower bound)."
     },
     "os_updates_until": {
       "$ref": "#/definitions/month",
