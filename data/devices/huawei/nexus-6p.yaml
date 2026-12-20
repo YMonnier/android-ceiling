@@ -5,15 +5,15 @@ model_codes:
   - Nexus 6P
 release_date: 2015-09
 launch_os: 6
-max_os:
+max_os: 8
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes:
+notes: max_os is the latest version listed by the sources as of 2026-12-20, not necessarily the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
-  - url: https://en.wikipedia.org/w/index.php?title=Nexus_6P&oldid=1384604351
-    fields: [release_date, launch_os]
-    checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=Nexus_6P&oldid=47653009
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-20

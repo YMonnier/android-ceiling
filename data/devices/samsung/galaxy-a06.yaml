@@ -5,9 +5,9 @@ model_codes:
   - SM-A065F
   - SM-A065M
 release_date: 2024-08
-launch_os:
-max_os:
-max_os_status: unknown
+launch_os: 14
+max_os: 16
+max_os_status: final
 os_updates_until: 2026-08
 security_updates_until:
 notes: endoflife.date expects security updates until 2028-08.
@@ -16,5 +16,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/samsung-mobile
-    fields: [release_date, os_updates_until, notes]
-    checked: 2026-12-19
+    fields: [release_date, os_updates_until, notes, max_os_status]
+    checked: 2026-12-20
+  - url: https://uk.wikipedia.org/w/index.php?title=Samsung_Galaxy_A06&oldid=47915700
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

@@ -6,13 +6,16 @@ model_codes:
   - CPH1825
   - CPH1881
 release_date:
-launch_os:
-max_os:
+launch_os: 8
+max_os: 10
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes:
+notes: max_os is the latest version listed by the sources as of 2026-12-20, not necessarily the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
+  - url: https://en.wikipedia.org/w/index.php?title=Oppo_F9&oldid=1382624389
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

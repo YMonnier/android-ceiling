@@ -4,13 +4,16 @@ name: Phone (3a) Lite
 model_codes:
   - A001T
 release_date:
-launch_os:
-max_os:
+launch_os: 14
+max_os: 16
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes:
+notes: max_os is the latest version listed by the sources as of 2026-12-20, not necessarily the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=CMF_Phone_2_Pro&oldid=48936445
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

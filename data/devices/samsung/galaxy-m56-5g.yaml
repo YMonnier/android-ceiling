@@ -4,8 +4,8 @@ name: Galaxy M56 5G
 model_codes:
   - SM-M566B
 release_date: 2025-04
-launch_os:
-max_os:
+launch_os: 15
+max_os: 16
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
@@ -17,3 +17,6 @@ sources:
   - url: https://endoflife.date/samsung-mobile
     fields: [release_date, notes]
     checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=Samsung_Galaxy_M56_5G&oldid=48567030
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

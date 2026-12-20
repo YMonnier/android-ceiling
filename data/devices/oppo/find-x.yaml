@@ -7,7 +7,7 @@ model_codes:
   - PAFM00
   - PAFT00
   - PAHM00
-release_date:
+release_date: 2018-06
 launch_os: 8
 max_os: 10
 max_os_status: unknown
@@ -18,6 +18,6 @@ sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
-  - url: https://en.wikipedia.org/w/index.php?title=Oppo_Find_X&oldid=1389247659
-    fields: [launch_os, max_os]
-    checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=Oppo_Find_X&oldid=49277894
+    fields: [launch_os, max_os, release_date]
+    checked: 2026-12-20

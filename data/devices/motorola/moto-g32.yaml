@@ -4,9 +4,9 @@ name: moto g32
 model_codes:
   - moto g32
 release_date: 2022-08
-launch_os:
-max_os:
-max_os_status: unknown
+launch_os: 12
+max_os: 13
+max_os_status: final
 os_updates_until:
 security_updates_until: 2025-08
 notes:
@@ -15,5 +15,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/motorola-mobility
-    fields: [release_date, security_updates_until]
-    checked: 2026-12-19
+    fields: [release_date, security_updates_until, max_os_status]
+    checked: 2026-12-20
+  - url: https://en.wikipedia.org/w/index.php?title=Moto_G32&oldid=1388920679
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

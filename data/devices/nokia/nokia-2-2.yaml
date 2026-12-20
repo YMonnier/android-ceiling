@@ -4,9 +4,9 @@ name: Nokia 2.2
 model_codes:
   - Nokia 2.2
 release_date: 2019-06
-launch_os:
-max_os:
-max_os_status: unknown
+launch_os: 9
+max_os: 11
+max_os_status: final
 os_updates_until:
 security_updates_until: 2022-05
 notes:
@@ -15,5 +15,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/nokia
-    fields: [release_date, security_updates_until]
-    checked: 2026-12-19
+    fields: [release_date, security_updates_until, max_os_status]
+    checked: 2026-12-20
+  - url: https://en.wikipedia.org/w/index.php?title=Nokia_2.2&oldid=1361477066
+    fields: [launch_os, max_os]
+    checked: 2026-12-20

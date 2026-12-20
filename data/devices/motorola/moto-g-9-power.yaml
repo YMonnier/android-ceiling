@@ -3,14 +3,17 @@ manufacturer: Motorola
 name: moto g(9) power
 model_codes:
   - moto g(9) power
-release_date:
-launch_os:
-max_os:
+release_date: 2020-11
+launch_os: 10
+max_os: 11
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes:
+notes: max_os is the latest version listed by the sources as of 2026-12-20, not necessarily the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
+  - url: https://uk.wikipedia.org/w/index.php?title=Moto_G9&oldid=48454124
+    fields: [release_date, launch_os, max_os]
+    checked: 2026-12-20

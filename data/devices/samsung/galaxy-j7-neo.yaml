@@ -6,9 +6,9 @@ model_codes:
   - SM-J701M
   - SM-J701MT
 release_date: 2017-07
-launch_os:
-max_os:
-max_os_status: unknown
+launch_os: 7
+max_os: 9
+max_os_status: final
 os_updates_until:
 security_updates_until: 2019-05
 notes:
@@ -17,5 +17,8 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://endoflife.date/samsung-mobile
-    fields: [release_date, security_updates_until]
-    checked: 2026-12-19
+    fields: [release_date, security_updates_until, max_os_status]
+    checked: 2026-12-20
+  - url: https://es.wikipedia.org/w/index.php?title=Samsung_Galaxy_J7_Neo&oldid=175842587
+    fields: [launch_os, max_os]
+    checked: 2026-12-20
