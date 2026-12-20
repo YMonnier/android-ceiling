@@ -4,13 +4,16 @@ name: HONOR Magic8 Lite
 model_codes:
   - MTN-NX1M
 release_date:
-launch_os:
-max_os:
+launch_os: 15
+max_os: 18
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes:
+notes: Honor policy (Android Enterprise Recommended list) guarantees Android 18 at least, security updates until 01/2028 at least (Europe, Latin America). max_os is that guaranteed minimum, not the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
+  - url: https://www.honor.com/global/tech/security-update/
+    fields: [launch_os, max_os, notes]
+    checked: 2026-12-20
