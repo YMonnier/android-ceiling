@@ -5,11 +5,11 @@ model_codes:
   - motorola edge 60
 release_date: 2025-03
 launch_os:
-max_os:
+max_os: 17
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes: endoflife.date expects security updates until 2029-03.
+notes: endoflife.date expects security updates until 2029-03. Motorola lists the edge 60 among the devices getting Android 17 (November 2026); max_os is a lower bound, not the ceiling.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
@@ -17,3 +17,6 @@ sources:
   - url: https://endoflife.date/motorola-mobility
     fields: [release_date, notes]
     checked: 2026-12-19
+  - url: https://9to5google.com/2026/11/20/motorola-confirms-list-of-devices-getting-android-17-updates/
+    fields: [max_os, notes]
+    checked: 2026-12-20
