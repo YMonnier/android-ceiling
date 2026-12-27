@@ -5,8 +5,8 @@ model_codes:
   - Nexus 5X
 release_date: 2015-10
 launch_os: 6
-max_os:
-max_os_status: unknown
+max_os: 8
+max_os_status: final
 os_updates_until:
 security_updates_until:
 notes:
@@ -15,5 +15,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Nexus_5X&oldid=1388246031
-    fields: [release_date, launch_os]
-    checked: 2026-12-19
+    fields: [release_date, launch_os, max_os, max_os_status]
+    checked: 2026-12-27

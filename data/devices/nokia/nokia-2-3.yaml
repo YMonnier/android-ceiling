@@ -4,7 +4,7 @@ name: Nokia 2.3
 model_codes:
   - Nokia 2.3
 release_date: 2019-12
-launch_os:
+launch_os: 9
 max_os: 11
 max_os_status: final
 os_updates_until:
@@ -18,5 +18,5 @@ sources:
     fields: [release_date, max_os_status, security_updates_until]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Nokia_2.3&oldid=1361477073
-    fields: [max_os]
-    checked: 2026-12-19
+    fields: [max_os, launch_os]
+    checked: 2026-12-27

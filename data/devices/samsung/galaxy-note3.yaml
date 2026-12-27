@@ -23,7 +23,7 @@ model_codes:
   - SM-N900V
   - SM-N900W8
 release_date: 2013-09
-launch_os:
+launch_os: 4
 max_os: 5
 max_os_status: unknown
 os_updates_until:
@@ -34,5 +34,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Note_3&oldid=1392068634
-    fields: [release_date, max_os]
-    checked: 2026-12-19
+    fields: [release_date, max_os, launch_os]
+    checked: 2026-12-27

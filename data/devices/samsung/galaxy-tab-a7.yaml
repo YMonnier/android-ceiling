@@ -10,7 +10,7 @@ model_codes:
   - SM-T507
   - SM-T509
 release_date:
-launch_os:
+launch_os: 10
 max_os: 12
 max_os_status: unknown
 os_updates_until:
@@ -21,5 +21,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_Tab_A7&oldid=1390363019
-    fields: [max_os]
-    checked: 2026-12-19
+    fields: [max_os, launch_os]
+    checked: 2026-12-27

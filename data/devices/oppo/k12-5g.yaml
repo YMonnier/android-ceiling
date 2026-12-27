@@ -4,7 +4,7 @@ name: K12 5G
 model_codes:
   - PJR110
 release_date: 2024-04
-launch_os:
+launch_os: 14
 max_os:
 max_os_status: unknown
 os_updates_until:
@@ -15,5 +15,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=OnePlus_Nord_CE4&oldid=1361478880
-    fields: [release_date]
-    checked: 2026-12-19
+    fields: [release_date, launch_os]
+    checked: 2026-12-27

@@ -4,7 +4,7 @@ name: Nokia XR21
 model_codes:
   - Nokia XR21
 release_date: 2023-05
-launch_os:
+launch_os: 12
 max_os: 15
 max_os_status: unknown
 os_updates_until:
@@ -18,5 +18,5 @@ sources:
     fields: [release_date, notes]
     checked: 2026-12-19
   - url: https://uk.wikipedia.org/w/index.php?title=Nokia_XR21&oldid=48927929
-    fields: [max_os]
-    checked: 2026-12-20
+    fields: [max_os, launch_os]
+    checked: 2026-12-27

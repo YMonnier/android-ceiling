@@ -9,7 +9,7 @@ model_codes:
   - GM1917
   - GM1925
 release_date: 2019-05
-launch_os:
+launch_os: 9
 max_os: 12
 max_os_status: unknown
 os_updates_until:
@@ -20,5 +20,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=OnePlus_7&oldid=1382784807
-    fields: [release_date, max_os]
-    checked: 2026-12-20
+    fields: [release_date, max_os, launch_os]
+    checked: 2026-12-27
