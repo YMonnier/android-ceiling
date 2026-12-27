@@ -5,7 +5,7 @@ model_codes:
   - RMX3581
   - RMX3623
 release_date: 2022-06
-launch_os:
+launch_os: 11
 max_os:
 max_os_status: unknown
 os_updates_until:
@@ -16,5 +16,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Realme_C30&oldid=1361479645
-    fields: [release_date]
-    checked: 2026-12-19
+    fields: [release_date, launch_os]
+    checked: 2026-12-27

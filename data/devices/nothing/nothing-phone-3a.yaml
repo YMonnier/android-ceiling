@@ -4,7 +4,7 @@ name: Nothing Phone (3a)
 model_codes:
   - A059
 release_date: 2025-03
-launch_os: 16
+launch_os:
 max_os: 16
 max_os_status: unknown
 os_updates_until:
@@ -15,5 +15,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Nothing_Phone_3a%2F3a_Pro&oldid=1383526675
-    fields: [release_date, launch_os, max_os]
-    checked: 2026-12-19
+    fields: [release_date, max_os]
+    checked: 2026-12-27

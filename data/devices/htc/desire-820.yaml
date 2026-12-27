@@ -5,7 +5,7 @@ model_codes:
   - HTC 0PFJ4
   - HTC Desire 820
 release_date:
-launch_os:
+launch_os: 4
 max_os: 6
 max_os_status: unknown
 os_updates_until:
@@ -16,5 +16,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=HTC_Desire_820&oldid=1363626314
-    fields: [max_os]
-    checked: 2026-12-19
+    fields: [max_os, launch_os]
+    checked: 2026-12-27

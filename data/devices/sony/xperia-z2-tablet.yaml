@@ -10,7 +10,7 @@ model_codes:
   - SO-05F
   - SOT21
 release_date:
-launch_os: 6
+launch_os: 4
 max_os: 6
 max_os_status: unknown
 os_updates_until:
@@ -22,4 +22,4 @@ sources:
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Sony_Xperia_Z2_tablet&oldid=1392257623
     fields: [launch_os, max_os]
-    checked: 2026-12-19
+    checked: 2026-12-27

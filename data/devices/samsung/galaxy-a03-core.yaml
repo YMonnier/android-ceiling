@@ -5,7 +5,7 @@ model_codes:
   - SM-A032F
   - SM-A032M
 release_date: 2021-12
-launch_os:
+launch_os: 11
 max_os: 13
 max_os_status: unknown
 os_updates_until:
@@ -19,5 +19,5 @@ sources:
     fields: [release_date, security_updates_until, notes]
     checked: 2026-12-20
   - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_A03&oldid=1386778603
-    fields: [max_os]
-    checked: 2026-12-20
+    fields: [max_os, launch_os]
+    checked: 2026-12-27

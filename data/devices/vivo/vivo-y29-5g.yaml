@@ -4,7 +4,7 @@ name: vivo Y29 5G
 model_codes:
   - V2420
 release_date: 2025-02
-launch_os:
+launch_os: 15
 max_os: 16
 max_os_status: unknown
 os_updates_until:
@@ -15,5 +15,5 @@ sources:
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Vivo_Y29&oldid=1361537060
-    fields: [release_date, max_os]
-    checked: 2026-12-19
+    fields: [release_date, max_os, launch_os]
+    checked: 2026-12-27

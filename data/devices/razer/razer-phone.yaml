@@ -5,7 +5,7 @@ model_codes:
   - Phone
 release_date: 2017-11
 launch_os: 7
-max_os: 7
+max_os: 9
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
@@ -16,4 +16,4 @@ sources:
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Razer_Phone&oldid=1366403803
     fields: [release_date, launch_os, max_os]
-    checked: 2026-12-19
+    checked: 2026-12-27

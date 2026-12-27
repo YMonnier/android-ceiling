@@ -11,7 +11,7 @@ model_codes:
   - SM-G800X
   - SM-G800Y
 release_date: 2014-07
-launch_os:
+launch_os: 4
 max_os: 6
 max_os_status: final
 os_updates_until:
@@ -25,5 +25,5 @@ sources:
     fields: [release_date, max_os_status, security_updates_until]
     checked: 2026-12-19
   - url: https://en.wikipedia.org/w/index.php?title=Samsung_Galaxy_S5_Mini&oldid=1384004271
-    fields: [max_os]
-    checked: 2026-12-19
+    fields: [max_os, launch_os]
+    checked: 2026-12-27
