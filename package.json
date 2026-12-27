@@ -12,6 +12,7 @@
     "build": "node --disable-warning=ExperimentalWarning scripts/build.ts",
     "serve": "node scripts/serve.ts",
     "validate": "node scripts/build.ts --check",
+    "audit": "node scripts/audit.ts",
     "report": "node src/cli.ts report",
     "test": "node --test test/*.test.ts",
     "typecheck": "tsc --noEmit"

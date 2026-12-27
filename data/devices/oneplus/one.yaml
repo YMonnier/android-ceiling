@@ -5,15 +5,15 @@ model_codes:
   - A0001
 release_date: 2014-04
 launch_os: 4
-max_os: 10
+max_os:
 max_os_status: unknown
 os_updates_until:
 security_updates_until:
-notes: max_os is the latest version listed by the sources as of 2026-12-20, not necessarily the ceiling.
+notes: Wikipedia lists Android 10 via LineageOS (unofficial) as current; the official ceiling is not given by this source.
 sources:
   - url: https://storage.googleapis.com/play_public/supported_devices.csv
     fields: [manufacturer, name, model_codes]
     checked: 2026-12-19
   - url: https://uk.wikipedia.org/w/index.php?title=OnePlus_One&oldid=44786380
-    fields: [launch_os, release_date, max_os]
-    checked: 2026-12-20
+    fields: [launch_os, release_date]
+    checked: 2026-12-27
